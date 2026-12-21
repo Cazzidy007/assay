@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Assay</title>
+<meta name="claude:search" content="A curated inventory of open-source tools and Claude skills from GitHub, in business, general and content sections. Each tool is a metal bar: gold passed, copper is on watch, lead was rejected. People filter by job, section, verdict or effort, open a bar to read the verdict, the catch and how it was checked, copy a prompt, and save favorites. Blue page with a black touchstone marked by one streak per tool.">
+<meta name="description" content="GitHub tools and AI skills, checked before they are recommended.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M3 6 28 3l2 26-28 1z' fill='%2323262b'/%3E%3Cpath d='M11 8 9 24M16 8l-2 16M21 8l-2 16' stroke='%23ffcd38' stroke-width='3.4'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<style>
+:root{color-scheme:light dark;--blue:light-dark(#1450d2,#0d2f86);--bg:light-dark(#fff,#071a4d);--ink:light-dark(#0c1d4a,#eef3ff);--soft:light-dark(#46557f,#b3c2ee);--line:light-dark(#c5d1ee,#2a4390);--wash:light-dark(#e6eeff,#0f2c74);--gold:#ffcd38;--stone:#23262b;--night:#0c1d4a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ul{margin:0;padding:0}h1,h2,h3{font-weight:800;font-stretch:116%;line-height:1.08;letter-spacing:-.012em;text-wrap:balance}
+.band{padding-inline:max(16px,calc((100vw - 1240px)/2))}a{color:inherit}ul{list-style:none}
+button,input,select{font:inherit;color:inherit}button{cursor:pointer}:focus-visible{outline:3px solid light-dark(#1450d2,#ffcd38);outline-offset:2px}.hero :focus-visible,.how :focus-visible{outline-color:var(--gold)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--blue);color:#fff;padding-block:18px 0;position:relative}
+.hero nav{display:flex;flex-wrap:wrap;gap:0 24px;align-items:center;margin-bottom:clamp(16px,3vw,36px)}
+.hero nav a{text-decoration:none;padding:10px 0;font-weight:500}.hero nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.hero nav .logo{font-weight:900;font-stretch:125%;font-size:22px;margin-right:auto}
+.lead{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:14px 48px;align-items:end}
+h1{font-size:clamp(32px,4.8vw,52px)}.lead p{font-size:17px;max-width:46ch}
+.slab{position:relative;margin-top:clamp(18px,2.6vw,30px);padding-bottom:28px}
+#stone{display:block;width:100%;overflow:visible}#stone a{cursor:pointer;transition:opacity .25s}#stone a:focus{outline:none}#stone a.dim{opacity:.13}
+#stone .hit{fill:transparent}#stone a:hover .hit,#stone a:focus-visible .hit{fill:#ffffff2b}
+#stone .rub{transform-box:fill-box;transform-origin:50% 0;animation:rub .5s cubic-bezier(.3,.8,.4,1) both}@keyframes rub{from{transform:scaleY(0)}}
+#tip{position:absolute;z-index:3;width:min(300px,86vw);background:#fff;color:#0c1d4a;padding:12px 14px;pointer-events:none;font-size:15px;line-height:1.4;box-shadow:6px 6px 0 #0000004d}#tip b{display:block;font-size:17px;font-weight:800;font-stretch:112%}
+@media(max-width:760px){.lead{grid-template-columns:minmax(0,1fr)}}@media(max-width:480px){.hero nav{gap:0 16px}.hero nav .logo{flex:1 0 100%}}
+</style>
+<header class="hero band" id="top">
+ <nav aria-label="Main"><a class="logo" href="#top">Assay</a><a href="#business">Business</a><a href="#general">General</a><a href="#content">Content</a><a href="#method">How we check</a></nav>
+ <div class="lead"><h1 id="headline">Most GitHub tools don't pass. Here are the ones that did.</h1>
+ <p>Each streak is one tool or AI skill, rubbed on a touchstone the way jewelers test gold. Long and bright means it passed. Select one to see why.</p></div>
+ <div class="slab"><svg id="stone" role="group" aria-label="Every tool checked, one streak each"></svg><div id="tip" role="status" hidden></div></div>
+</header>
+
+<style>
+.day{background:var(--gold);color:var(--night);padding-block:clamp(26px,3.4vw,44px);display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:28px 56px}
+.day h2{font-size:17px;font-stretch:100%;font-weight:700;letter-spacing:0;margin-bottom:10px}
+#pick .nm{font-size:clamp(28px,4vw,44px);font-weight:800;font-stretch:118%;line-height:1.05;letter-spacing:-.015em}#pick p{font-size:18px;max-width:50ch;margin:10px 0 16px}
+.solid{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border:0;background:var(--night);color:#fff;font-weight:700;text-decoration:none}.solid:hover{background:#1450d2}
+#log li{padding:10px 0;border-top:2px solid var(--night)}#log b{display:block}#log button{border:0;background:none;padding:4px 0;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+@media(max-width:760px){.day{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="day band" aria-label="Today"><div><h2>Today's pick</h2><div id="pick"></div></div><div><h2>Latest checks</h2><ul id="log"></ul></div></section>
+
+<style>
+.shop{display:grid;grid-template-columns:216px minmax(0,1fr);gap:0 44px;padding-block:clamp(28px,4vw,52px) 0;scroll-margin-top:0}
+.rail{position:sticky;top:16px;align-self:start;display:grid;gap:1px;max-height:calc(100vh - 32px);overflow-y:auto;scrollbar-width:thin}
+.rail button{display:flex;justify-content:space-between;gap:12px;width:100%;border:0;background:none;text-align:start;padding:4px 12px;min-height:32px;align-items:center;color:var(--soft)}.rail button:hover{background:var(--wash);color:var(--ink)}
+.rail .s{font-weight:800;font-size:18px;font-stretch:110%;color:var(--ink);margin-top:6px;min-height:42px}.rail .s:first-child{margin:0}.rail button[aria-pressed=true]{background:var(--ink);color:var(--bg)}.rail .n{font-weight:500;font-size:15px;font-stretch:100%;opacity:.8;font-variant-numeric:tabular-nums}
+.find{display:grid;gap:14px;margin-bottom:22px}.find h2{font-size:clamp(26px,3.4vw,38px)}
+.jobs{display:flex;flex-wrap:wrap;gap:8px}.jobs button{min-height:42px;padding:0 16px;border:2px solid var(--ink);background:none;font-weight:600;flex:none}.jobs button:hover{background:var(--wash)}.jobs button[aria-pressed=true]{background:var(--gold);color:var(--night);border-color:var(--gold)}
+.row{display:flex;flex-wrap:wrap;gap:10px}.row input{flex:1 1 240px;height:46px;border:2px solid var(--ink);background:var(--bg);padding:0 14px;font-size:16px;border-radius:0}
+.row select{height:46px;border:2px solid var(--ink);background:var(--bg);padding:0 10px;font-size:16px;font-weight:600;border-radius:0;flex:0 1 auto}
+.count{display:flex;flex-wrap:wrap;gap:4px 14px;align-items:center;color:var(--soft);min-height:32px}.count button{border:0;background:none;padding:4px 0;font-weight:700;color:var(--ink);text-decoration:underline;text-underline-offset:3px}
+.grp{margin-bottom:38px}.grp>h3{font-size:24px;margin-bottom:4px}.grp>p{color:var(--soft);margin-bottom:14px;max-width:62ch}
+.bars{display:grid;grid-template-columns:repeat(auto-fill,minmax(256px,1fr));gap:14px}.bars+.bars{margin-top:14px}.bars.lo{grid-template-columns:repeat(auto-fill,minmax(196px,1fr))}
+.bar{--t:#2b1c00;--p:#4d3500;--pi:#ffe08a;position:relative;display:flex;flex-direction:column;gap:8px;padding:14px 14px 12px;border:9px solid;color:var(--t);transition:transform .16s,box-shadow .16s}
+.bar:hover{transform:translateY(-3px);box-shadow:0 12px 0 -6px light-dark(#0c1d4a2e,#00000073)}.bar:active{transform:none}
+.bar.keep{background:linear-gradient(158deg,#ffe07a,#ffc92e 55%,#f6b916);border-color:#ffeeb0 #e3ab1b #b98207 #f8cc4d}
+.bar.watch{--t:#2b1206;--p:#5b2c13;--pi:#ffd3b5;background:linear-gradient(158deg,#eab38d,#d99365);border-color:#f7d0b5 #c27d4f #94562f #e3a57d}
+.bar.reject{--t:#14181e;--p:#3b424b;--pi:#dfe4ea;background:linear-gradient(158deg,#c4cbd3,#a9b1bb);border-color:#e1e6eb #969ea9 #6f7781 #bcc3cc}
+.hd{display:flex;gap:10px;align-items:flex-start;justify-content:space-between}
+.punch{flex:none;width:40px;height:40px;background:var(--p);color:var(--pi);display:grid;place-items:center;clip-path:polygon(24% 0,76% 0,100% 24%,100% 76%,76% 100%,24% 100%,0 76%,0 24%)}.punch svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.open{border:0;background:none;padding:0;text-align:start;color:inherit;font-weight:850;font-size:22px;line-height:1.1;font-stretch:112%;letter-spacing:-.01em;text-shadow:0 1px 0 #ffffff80}.open::after{content:"";position:absolute;inset:-9px}.open:focus-visible{outline:none}.open:focus-visible::after{outline:3px solid light-dark(#1450d2,#fff);outline-offset:3px}
+.bar p{font-size:15.5px;line-height:1.42;flex:1}.ft{font-size:14px;font-weight:700;display:flex;flex-wrap:wrap;gap:2px 12px;min-height:22px}
+.star{position:relative;z-index:1;flex:none;width:44px;height:44px;margin:-6px -8px -6px 0;border:0;background:none;color:inherit;display:grid;place-items:center}.star svg{width:24px;height:24px;fill:none;stroke:currentColor;stroke-width:2;stroke-linejoin:round}.star[aria-pressed=true] svg{fill:currentColor}
+.lo .bar{border-width:7px;padding:11px 12px 10px;gap:5px}.lo .open{font-size:18px}.lo .open::after{inset:-7px}.lo .bar p{font-size:15px}.lo .punch{width:32px;height:32px}.lo .punch svg{width:18px;height:18px}.lo .star{width:36px;height:36px;margin:-4px -7px 0 0}
+.fresh{background:var(--night);color:#fff;padding:0 8px}.empty{padding:36px 0;font-size:18px;max-width:52ch}
+@media(max-width:1000px){.shop{grid-template-columns:minmax(0,1fr)}.rail{position:static;display:flex;overflow:auto hidden;max-height:none;gap:8px;margin:0 -16px 22px;padding:0 16px 4px}.rail .f{display:none}.rail .s{flex:none;width:auto;margin:0;border:2px solid var(--ink);padding:0 14px;font-size:16px}}
+@media(max-width:600px){.jobs{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px;padding:0 16px 6px}.bars{grid-template-columns:minmax(0,1fr)}.bars.lo{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.lo .bar{padding:9px 9px 8px}.lo .open{font-size:16px;overflow-wrap:anywhere}.lo .bar p{font-size:14.5px}.row select{flex:1 1 40%}}
+</style>
+<main class="shop band" id="tools">
+ <nav class="rail" id="rail" aria-label="Sections"></nav>
+ <div><div class="find"><h2>What do you need to do?</h2><div class="jobs" id="jobs" role="group" aria-label="Jobs"></div>
+  <div class="row"><label class="vh" for="q">Search tools</label><input id="q" type="search" placeholder="Search names, uses and catches" autocomplete="off">
+  <label class="vh" for="fv">Verdict</label><select id="fv"><option value="all">All verdicts</option><option value="keep">Passed</option><option value="watch">Watching</option><option value="reject">Rejected</option></select>
+  <label class="vh" for="fe">Effort</label><select id="fe"><option value="all">Any effort</option><option value="easy">Easy</option><option value="medium">Some setup</option><option value="hard">Technical</option></select>
+  <label class="vh" for="so">Sort</label><select id="so"><option value="sec">By section</option><option value="new">Newest here</option><option value="upd">Recently updated</option><option value="az">A to Z</option></select></div></div>
+  <div class="count"><span id="n" aria-live="polite"></span><button id="clear" hidden>Clear filters</button></div>
+  <div id="list"><p class="empty">Loading the inventory.</p></div></div>
+</main>
+
+<style>
+dialog{border:0;padding:0;margin:0 0 0 auto;width:min(560px,100vw);max-width:none;height:100dvh;max-height:none;background:var(--bg);color:var(--ink);overflow-y:auto;overscroll-behavior:contain}dialog::backdrop{background:#04102fb3}
+dialog[open]{animation:slide .22s ease-out}@keyframes slide{from{transform:translateX(60px);opacity:0}}
+.top{padding:18px 24px 24px}.top.keep{background:linear-gradient(158deg,#ffe07a,#ffc92e 60%,#f0b010);color:#2b1c00;--p:#4d3500;--pi:#ffe08a}.top.watch{background:linear-gradient(158deg,#eab38d,#d48b5c);color:#2b1206;--p:#5b2c13;--pi:#ffd3b5}.top.reject{background:linear-gradient(158deg,#c4cbd3,#a3abb5);color:#14181e;--p:#3b424b;--pi:#dfe4ea}
+.ctl{display:flex;gap:6px;justify-content:flex-end;margin:0 -10px 14px 0}.ctl button{width:44px;height:44px;border:0;background:none;display:grid;place-items:center}.ctl button:hover{background:#00000018}.ctl svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}.top :focus-visible{outline-color:#0c1d4a}
+.top h2:focus{outline:none}.top h2{font-size:clamp(28px,6vw,38px);margin:14px 0 8px}.top>p{font-size:18px;max-width:44ch}.top .ft{margin-top:14px;font-size:15px}
+.in{padding:22px 24px 36px;display:grid;gap:20px}.in h3{font-size:16px;font-stretch:100%;font-weight:700;letter-spacing:0;margin-bottom:3px;color:var(--soft)}.in p{max-width:60ch}.big{font-size:18px}
+.warn{background:var(--wash);padding:12px 14px}.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;border-block:2px solid var(--ink);padding-block:12px}.facts dt{color:var(--soft);font-size:14px}.facts dd{font-weight:700}
+.go{display:flex;flex-wrap:wrap;gap:10px}.go>*{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 18px;font-weight:700;text-decoration:none;border:2px solid var(--ink);background:none;color:var(--ink);flex:1 1 150px}.go .a{background:var(--blue);border-color:var(--blue);color:#fff}.go>*:hover{filter:brightness(1.1)}
+.in pre{margin:6px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.5 Archivo,Arial,sans-serif;background:var(--wash);padding:14px;user-select:all}
+</style>
+<dialog id="d" aria-labelledby="dn"></dialog>
+
+<style>
+.how{background:var(--blue);color:#fff;margin-top:clamp(40px,6vw,72px);padding-block:clamp(36px,5vw,64px)}.how h2{font-size:clamp(30px,4.4vw,44px);max-width:18ch}
+.how ol{list-style:none;padding:0;margin:28px 0 36px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:24px 32px}.how li{border-top:3px solid var(--gold);padding-top:14px}.how li b{display:block;font-size:19px;font-stretch:112%;font-weight:800;margin-bottom:6px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 48px}.two h3{font-size:19px;margin-bottom:6px}.two p{max-width:62ch}
+footer{background:var(--stone);color:#e9edf5;padding-block:24px 32px}footer p{max-width:84ch}footer p+p{margin-top:8px}
+@media(max-width:900px){.how ol{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:560px){.how ol,.two{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="how band" id="method"><h2>Rejected unless it passes all four</h2>
+<ol><li><b>Someone real made it</b>We look at who built it, how long they have kept at it, and who else helps.</li><li><b>It is alive and licensed</b>No license, no updates in six months, or under 60 days old means it cannot pass.</li><li><b>We tried it, or read it</b>Tools marked Tested were run on a real task. The rest were read, and say so.</li><li><b>You would actually use it</b>Each one has to name a job it does for you. Interesting is not enough.</li></ol>
+<div class="two"><div><h3>What the marks mean</h3><p>Easy means upload it to Claude, connect it, or open a website. Some setup means installing an app or running a few commands. Technical means Python, R or serious setup.</p></div>
+<div><h3>What this cannot promise</h3><p>Read is weaker than Tested, and code can change after we look. A skill runs with your permissions, so have Claude read it before you add it. Every passed tool has a prompt that does that.</p></div></div></section>
+<footer class="band"><p>The checking and write-ups are done by Claude, an AI made by Anthropic. Four of the tools that passed are Anthropic's own (Finance pack, Variance analysis, Skill creator and Frontend design), so weigh those verdicts accordingly.</p><p>Star counts are left out on purpose, because they can be bought. Saved tools stay in this browser only. <span id="upd"></span> <a href="https://github.com/Cazzidy007/assay" target="_blank" rel="noopener">Code, rules and corrections on GitHub</a>.</p></footer>
+
+<script>
+{
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const SECS=[['business','Business','What an MBA covers, as tools, plus a pharma shelf.'],['general','General','Everyday work: thinking, writing, documents and job hunting.'],['content','Content','Making things: video, design and software built with AI.']];
+const V=['keep','watch','reject'],WORD={keep:'Passed',watch:'Watching',reject:'Rejected'},EFF={easy:'Easy',medium:'Some setup',hard:'Technical'},PRF={tested:'Tested',team:'Tested by its makers',read:'Read, not run'};
+const IC={Finance:'M4 20V11M10 20V5M16 20v-7M2 20h20',Accounting:'M5 3h14v18H5zM9 3v18M12 8h4M12 12h4',Strategy:'M6 21V4h12l-3 4 3 4H6',Negotiation:'M3 4h11v8H8l-3 3v-3H3zM17 9h4v8h-2v3l-3-3h-5v-2',Marketing:'M4 10v4h3l9 5V5l-9 5zM20 9v6',Operations:'M3 4h6v6H3zM15 14h6v6h-6zM9 7h9v7',Pharma:'M9 3h6M10 3v6L4 19a1 1 0 0 0 1 2h14a1 1 0 0 0 1-2L14 9V3M7 15h10',Thinking:'M9 18h6M10 21h4M8 14a6 6 0 1 1 8 0c-1 1-1 2-1 4H9c0-2 0-3-1-4',Writing:'M4 20l1-5L16 4l4 4L9 19zM13 7l4 4',Career:'M3 8h18v12H3zM9 8V4h6v4M3 13h18',Documents:'M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6',Research:'M10 4a6 6 0 1 0 0 12 6 6 0 0 0 0-12M15 15l6 6',Money:'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18M12 7v10M15 9.500c-1-1.500-6-1.500-6 .500s6 2 6 4-5 2-6 .500',Video:'M3 6h12v12H3zM15 10l6-3v10l-6-3',Design:'M12 3l9 9-9 9-9-9zM12 8v8M8 12h8','AI coding':'M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16',Images:'M3 5h18v14H3zM3 16l5-5 4 4 3-3 6 5M16 9h.01',Voice:'M12 3a3 3 0 0 0-3 3v5a3 3 0 0 0 6 0V6a3 3 0 0 0-3-3M6 11a6 6 0 0 0 12 0M12 17v4'};
+const punch=s=>`<span class="punch" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="${IC[s]||IC.Thinking}"/></svg></span>`,ico=d=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`,STAR='M12 3l2.800 5.800 6.200.900-4.500 4.400 1.100 6.300L12 17.400 6.400 20.400l1.100-6.300L3 9.700l6.200-.900z';
+const dt=d=>new Date(d+'T12:00'),day=d=>dt(d).toLocaleDateString('en-US',{day:'numeric',month:'long',year:'numeric'}),mon=d=>dt(d).toLocaleDateString('en-US',{month:'short',year:'numeric'});
+const store=(k,v)=>{try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch{return null}};
+let D=[],ST={},LOG=[],F={sec:'all',shelf:'',job:'',v:'all',e:'all',q:'',sort:'sec'},shown=[],saved=new Set((store('assay-saved')||'').split(',').filter(Boolean));
+const seen=store('assay-seen'),isNew=t=>seen&&t.added>seen,upd=t=>ST[t.repo]?.updated||t.updated;
+const flag=t=>{const s=ST[t.repo]||{};if(s.missing)return'This project can no longer be found on GitHub.';if(s.archived)return'Its makers have archived it. No more updates.';if((Date.now()-dt(upd(t)))/864e5>183&&t.verdict=='keep')return'No updates in over six months. Its pass is under review.';return''};
+const prompt=t=>`Look at this GitHub project: ${t.url}\n\n1. Explain in plain English what it does.\n2. Read its files and tell me about anything risky: what it can access, what it sends out, and any instructions I would not expect.\n3. If it looks safe, walk me through adding it, then help me use it for this: ${t.use}`;
+const get=id=>D.find(t=>t.id==id);
+const star=t=>`<button class="star" data-save="${esc(t.id)}" aria-pressed="${saved.has(t.id)}" aria-label="Save ${esc(t.name)}">${ico(STAR)}</button>`;
+const bar=t=>`<article class="bar ${t.verdict}"><div class="hd">${punch(t.shelf)}${star(t)}</div><button class="open" data-id="${esc(t.id)}">${esc(t.name)}</button><p>${esc(t.what)}</p><div class="ft">${isNew(t)?'<span class="fresh">New</span>':''}<span>${t.verdict=='keep'?PRF[t.proof]:WORD[t.verdict]}</span>${t.effort?`<span>${EFF[t.effort]}</span>`:''}${flag(t)?'<span>Check needed</span>':''}</div></article>`;
+
+function match(t){const q=F.q.toLowerCase().split(/\s+/).filter(Boolean);return(F.sec=='all'||(F.sec=='saved'?saved.has(t.id):t.section==F.sec))&&(!F.shelf||t.shelf==F.shelf)&&(!F.job||t.jobs?.includes(F.job))&&(F.v=='all'||t.verdict==F.v)&&(F.e=='all'||t.effort==F.e)&&q.every(w=>[t.name,t.what,t.use,t.catch,t.why,t.shelf,t.section,t.repo,...(t.jobs||[])].join(' ').toLowerCase().includes(w))}
+const bars=L=>{const a=L.filter(t=>t.verdict=='keep'),b=L.filter(t=>t.verdict!='keep');return(a.length?`<div class="bars">${a.map(bar).join('')}</div>`:'')+(b.length?`<div class="bars lo">${b.map(bar).join('')}</div>`:'')};
+function draw(){
+ let L=D.filter(match);const vi=t=>V.indexOf(t.verdict);
+ L.sort(F.sort=='az'?(a,b)=>a.name.localeCompare(b.name):F.sort=='upd'?(a,b)=>upd(b).localeCompare(upd(a)):F.sort=='new'?(a,b)=>b.added.localeCompare(a.added)||vi(a)-vi(b):(a,b)=>SECS.findIndex(s=>s[0]==a.section)-SECS.findIndex(s=>s[0]==b.section)||vi(a)-vi(b));
+ shown=L.map(t=>t.id);
+ $('#list').innerHTML=!L.length?`<p class="empty">${F.sec=='saved'&&!saved.size?'Nothing saved yet. Press the star on any bar and it will wait for you here.':'Nothing matches. Try a broader word or clear the filters.'}</p>`:F.sort=='sec'?SECS.map(([id,n,s])=>{const G=L.filter(t=>t.section==id);return G.length?`<section class="grp"><h3>${F.shelf||n}</h3>${F.shelf||F.job?'':`<p>${s}</p>`}${bars(G)}</section>`:''}).join(''):`<div class="bars">${L.map(bar).join('')}</div>`;
+ $('#n').textContent=L.length==D.length?`${D.length} tools`:`${L.length} of ${D.length} tools`;
+ $('#clear').hidden=F.sec=='all'&&!F.shelf&&!F.job&&F.v=='all'&&F.e=='all'&&!F.q;
+ $('#rail').innerHTML=`<button class="s" data-sec="all" aria-pressed="${F.sec=='all'}">Everything<span class="n">${D.length}</span></button><button class="s" data-sec="saved" aria-pressed="${F.sec=='saved'}">Saved<span class="n">${saved.size}</span></button>`+SECS.map(([id,n])=>{const S=D.filter(t=>t.section==id);return`<button class="s" data-sec="${id}" aria-pressed="${F.sec==id&&!F.shelf}">${n}<span class="n">${S.length}</span></button>`+[...new Set(S.map(t=>t.shelf))].map(h=>`<button class="f" data-sec="${id}" data-shelf="${esc(h)}" aria-pressed="${F.sec==id&&F.shelf==h}">${esc(h)}<span class="n">${S.filter(t=>t.shelf==h).length}</span></button>`).join('')}).join('');
+ for(const b of document.querySelectorAll('#jobs button'))b.setAttribute('aria-pressed',b.dataset.j==F.job);
+ $('#q').value!=F.q&&($('#q').value=F.q);$('#fv').value=F.v;$('#fe').value=F.e;$('#so').value=F.sort;
+ dim();
+}
+function dim(){const s=new Set(shown);for(const a of document.querySelectorAll('#stone a'))a.classList.toggle('dim',!s.has(a.dataset.t))}
+const set=o=>{Object.assign(F,o);draw()};
+const X='M5 5l14 14M19 5L5 19',LT='M15 5l-7 7 7 7',RT='M9 5l7 7-7 7';
+let cur='';
+function open(id){
+ const t=get(id);if(!t)return;cur=id;const d=$('#d'),k=t.verdict=='keep',f=flag(t),many=shown.includes(id)&&shown.length>1;
+ d.innerHTML=`<div class="top ${t.verdict}"><div class="ctl">${many?`<button data-go="-1" aria-label="Previous tool">${ico(LT)}</button><button data-go="1" aria-label="Next tool">${ico(RT)}</button>`:''}<button data-x aria-label="Close">${ico(X)}</button></div>${punch(t.shelf)}<h2 id="dn" tabindex="-1">${esc(t.name)}</h2><p>${esc(t.what)}</p><div class="ft"><span>${WORD[t.verdict]}</span>${t.proof?`<span>${PRF[t.proof]}</span>`:''}${t.effort?`<span>${EFF[t.effort]}</span>`:''}<span>${esc(t.shelf)}</span></div></div>
+ <div class="in">${f?`<p class="warn"><b>Check needed.</b> ${f}</p>`:''}${k?`<div><h3>Use it to</h3><p class="big">${esc(t.use)}</p></div><div><h3>The catch</h3><p class="big">${esc(t.catch)}</p></div><div><h3>How we checked</h3><p class="big">${esc(t.proofNote)}</p></div>`:`<div><h3>${t.verdict=='watch'?'What is in the way':'Why it was rejected'}</h3><p class="big">${esc(t.why)}</p></div>`}
+ <dl class="facts"><div><dt>Started</dt><dd>${esc(t.since)}</dd></div><div><dt>Last updated</dt><dd>${mon(upd(t))}</dd></div><div><dt>People on it</dt><dd>${esc(t.people)}</dd></div></dl>
+ <div class="go">${k?'<button class="a" data-copy>Copy prompt</button>':''}<a href="${esc(t.url)}" target="_blank" rel="noopener">Open on GitHub</a><button data-save="${esc(t.id)}" aria-pressed="${saved.has(t.id)}">${saved.has(t.id)?'Saved':'Save'}</button></div>
+ ${k?`<div><h3>Paste this into Claude to vet it and get started</h3><pre>${esc(prompt(t))}</pre></div>`:''}</div>`;
+ if(!d.open)d.showModal();$('#dn').focus({preventScroll:true});d.scrollTop=0;history.replaceState(null,'','#'+id);
+}
+$('#d').addEventListener('close',()=>{const b=document.querySelector(`.open[data-id="${CSS.escape(cur)}"]`);cur='';history.replaceState(null,'',location.pathname+location.search);b?.focus({preventScroll:true})});
+const step=n=>{const i=shown.indexOf(cur);if(i>=0)open(shown[(i+n+shown.length)%shown.length])};
+$('#d').addEventListener('click',async e=>{if(e.target.id=='d'||e.target.closest('[data-x]'))return $('#d').close();const g=e.target.closest('[data-go]');if(g){const n=g.dataset.go;step(+n);$(`#d [data-go="${n}"]`)?.focus();return}const c=e.target.closest('[data-copy]');if(c){try{await navigator.clipboard.writeText(prompt(get(cur)));c.textContent='Prompt copied'}catch{getSelection().selectAllChildren($('#d pre'));c.textContent='Selected below, now copy'}setTimeout(()=>c.isConnected&&(c.textContent='Copy prompt'),2400)}});
+document.addEventListener('click',e=>{
+ const s=e.target.closest('[data-save]');if(s){const id=s.dataset.save;saved.has(id)?saved.delete(id):saved.add(id);store('assay-saved',[...saved].join(','));const on=saved.has(id);if(s.closest('dialog')){s.textContent=on?'Saved':'Save';s.setAttribute('aria-pressed',on);draw()}else{draw();document.querySelector(`.star[data-save="${CSS.escape(id)}"]`)?.focus({preventScroll:true})}return}
+ const o=e.target.closest('[data-id]');if(o)return open(o.dataset.id);
+ const r=e.target.closest('#rail button');if(r){const {sec,shelf=''}=r.dataset;set({sec,shelf,job:''});$('#rail [aria-pressed=true]')?.focus({preventScroll:true});return}
+ const j=e.target.closest('#jobs button');if(j)return set(F.job==j.dataset.j?{job:''}:{job:j.dataset.j,sec:'all',shelf:'',v:'all',e:'all',q:''});
+ const a=e.target.closest('a[href^="#"]');if(a){const h=a.getAttribute('href').slice(1);if(go(h))e.preventDefault()}
+});
+function go(h){if(get(h)){open(h);return true}if(SECS.some(s=>s[0]==h)){set({sec:h,shelf:'',job:'',v:'all',e:'all',q:''});$('#tools').scrollIntoView();return true}return false}
+$('#q').addEventListener('input',e=>set({q:e.target.value}));$('#fv').addEventListener('change',e=>set({v:e.target.value}));$('#fe').addEventListener('change',e=>set({e:e.target.value}));$('#so').addEventListener('change',e=>set({sort:e.target.value}));
+$('#clear').addEventListener('click',()=>{set({sec:'all',shelf:'',job:'',v:'all',e:'all',q:''});$('#q').focus()});
+addEventListener('keydown',e=>{if($('#d').open){if(e.key=='ArrowRight')step(1);if(e.key=='ArrowLeft')step(-1)}else if(e.key=='/'&&!/INPUT|SELECT|TEXTAREA/.test(document.activeElement.tagName)&&!e.ctrlKey&&!e.metaKey){e.preventDefault();$('#q').focus()}});
+addEventListener('hashchange',()=>go(location.hash.slice(1)));
+
+// the touchstone
+const rnd=s=>()=>(s=(s*16807)%2147483647)/2147483647;let first=true,lastW=0;
+function stone(){
+ const svg=$('#stone'),W=svg.clientWidth;if(!W||!D.length||W==lastW)return;lastW=W;const sm=W<620,lab=sm?0:120,pad=sm?18:44,head=sm?66:86,rh=sm?104:108,H=head+rh*3-(sm?10:2);
+ const max=V.map(v=>Math.max(...SECS.map(s=>D.filter(t=>t.section==s[0]&&t.verdict==v).length))),gap=sm?14:44,st=(W-pad*2-lab-gap*2)/max.reduce((a,b)=>a+b),x0=[pad+lab];x0[1]=x0[0]+max[0]*st+gap;x0[2]=x0[1]+max[1]*st+gap;
+ svg.setAttribute('viewBox',`0 0 ${W} ${H}`);svg.style.height=H+'px';
+ const c=sm?12:26,pts=`${c},6 ${W*.31},0 ${W*.62},9 ${W-c*1.4},2 ${W},${H*.2} ${W-c*.4},${H} 0,${H} ${c*.3},${H*.24}`;
+ let o=`<defs><linearGradient id="sg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#424852"/><stop offset=".45" stop-color="#25282d"/><stop offset="1" stop-color="#131517"/></linearGradient><clipPath id="sc"><polygon points="${pts}"/></clipPath></defs><polygon points="${pts}" fill="#04154a" fill-opacity=".45" transform="translate(${sm?6:12} ${sm?8:14})"/><polygon points="${pts}" fill="url(#sg)"/><g clip-path="url(#sc)">`;
+ const g=rnd(77);for(let i=0;i<(sm?80:200);i++){const x=g()*W,y=g()*H,l=6+g()*46;o+=`<path d="M${x.toFixed(1)} ${y.toFixed(1)}l${l.toFixed(1)} ${(-l*.22).toFixed(1)}" stroke="#fff" stroke-opacity="${(.02+g()*.05).toFixed(3)}" stroke-width="${(.6+g()).toFixed(1)}"/>`}
+ o+=`<polyline points="${c*.3},${H*.24} ${c},6 ${W*.31},0 ${W*.62},9 ${W-c*1.4},2" fill="none" stroke="#98a1ad" stroke-width="5"/></g>`;
+ V.forEach((v,i)=>o+=`<text x="${x0[i]}" y="${sm?36:46}" fill="#fff" font-size="${sm?24:34}" font-weight="800" style="font-stretch:118%">${D.filter(t=>t.verdict==v).length}</text><text x="${x0[i]}" y="${sm?53:67}" fill="#d3d9e2" font-size="${sm?13:16}">${WORD[v]}</text>`);
+ const COL={keep:['#ffe9a0','#ffcd38','#e2a40c'],watch:['#efbd9a','#cf895b','#a05f37'],reject:['#b4bcc6','#848c96','#626a74']},LEN={keep:.76,watch:.5,reject:.24};let n=0;
+ SECS.forEach((s,r)=>{const y0=head+rh*r;o+=sm?`<text x="${pad}" y="${y0+12}" fill="#fff" font-size="13" font-weight="700">${s[1]}</text>`:`<text x="${pad}" y="${y0+rh*.48}" fill="#fff" font-size="18" font-weight="700">${s[1]}</text>`;
+  V.forEach((v,i)=>D.filter(t=>t.section==s[0]&&t.verdict==v).forEach((t,k)=>{const z=rnd(t.id.split('').reduce((a,ch)=>a*31+ch.charCodeAt(0)|0,7)>>>1||1),x=x0[i]+k*st+st/2,top=y0+(sm?20:6),L=(rh-(sm?26:16))*LEN[v]*(.92+z()*.16),w=Math.min(st*.66,sm?8:19);let p='';
+   for(let j=0;j<13;j++){const dx=(j/12-.5)*w,a=z()*L*.16,b=L-z()*L*.24;p+=`<path d="M${(x+dx+3).toFixed(1)} ${(top+a).toFixed(1)}L${(x+dx-3).toFixed(1)} ${(top+b).toFixed(1)}" stroke="${COL[v][j<4?0:j<9?1:2]}" stroke-width="${(w/13*(.85+z()*.9)).toFixed(2)}" stroke-opacity="${(.66+z()*.34).toFixed(2)}" stroke-linecap="round"/>`}
+   o+=`<a href="#${t.id}" data-t="${t.id}" aria-label="${esc(t.name)}: ${WORD[v]}"><rect class="hit" x="${(x-st/2).toFixed(1)}" y="${top-6}" width="${st.toFixed(1)}" height="${rh-(sm?16:10)}"/><g${first?` class="rub" style="animation-delay:${n++*14}ms"`:''}>${p}</g></a>`}))});
+ svg.innerHTML=o;first=false;dim();
+}
+const tip=$('#tip');
+for(const ev of['pointerover','focusin'])$('#stone').addEventListener(ev,e=>{const a=e.target.closest('a');if(!a||e.pointerType=='touch')return;const t=get(a.dataset.t),b=document.createElement('b');b.textContent=t.name;tip.replaceChildren(b,`${WORD[t.verdict]}. ${t.what}`);tip.hidden=false;const r=a.querySelector('.hit').getBoundingClientRect(),p=tip.parentElement.getBoundingClientRect();tip.style.left=Math.max(0,Math.min(p.width-tip.offsetWidth,r.left-p.left+r.width/2-tip.offsetWidth/2))+'px';tip.style.top=(r.top-p.top-tip.offsetHeight-6)+'px'});
+for(const ev of['pointerleave','focusout'])$('#stone').addEventListener(ev,()=>tip.hidden=true);
+
+function build(){
+ const K=D.filter(t=>t.verdict=='keep'),now=new Date(),n=Math.floor((Date.UTC(now.getFullYear(),now.getMonth(),now.getDate())-Date.UTC(2026,11,21))/864e5);
+ $('#headline').textContent=`We checked ${D.length} GitHub tools. Only ${K.length} passed.`;
+ const E=K.filter(t=>t.effort!='hard'),t=E[((n*5+E.findIndex(x=>x.id=='grill-me'))%E.length+E.length)%E.length];
+ $('#pick').innerHTML=`<p class="nm">${esc(t.name)}</p><p>${esc(t.what)} ${esc(t.use)}</p><button class="solid" data-id="${esc(t.id)}">See the verdict</button>`;
+ const fresh=D.filter(isNew);
+ $('#log').innerHTML=(fresh.length?`<li><b>${fresh.length} new since your last visit</b>${fresh.map(x=>`<button data-id="${esc(x.id)}">${esc(x.name)}</button>`).join(', ')}</li>`:'')+LOG.slice(0,fresh.length?2:3).map(l=>`<li><b>${day(l.date)}</b>${esc(l.note)} ${(l.ids||[]).map(get).filter(Boolean).map(x=>`<button data-id="${esc(x.id)}">${esc(x.name)}</button>`).join(', ')}</li>`).join('')+(LOG.length<3&&!fresh.length?`<li>When you come back, anything added since this visit shows up here first.</li>`:'');
+ $('#jobs').innerHTML=[...new Set(D.flatMap(x=>x.jobs||[]))].map(j=>`<button data-j="${esc(j)}" aria-pressed="false">${esc(j)}</button>`).join('');
+ $('#upd').textContent=ST_DATE?`Update dates last refreshed ${day(ST_DATE)}.`:'';
+ store('assay-seen',D.map(x=>x.added).sort().pop());draw();
+}
+let ST_DATE='';
+addEventListener('claude:export',e=>e.detail.setRows('#list',D.map(t=>({Name:t.name,Section:t.section,Shelf:t.shelf,Verdict:WORD[t.verdict],What:t.what,Use:t.use||'',Catch:t.catch||t.why||'',Checked:t.proofNote||'',Link:t.url,Saved:saved.has(t.id)?'Yes':''}))));
+const load=(f,d)=>fetch(f,{cache:'no-cache'}).then(r=>r.ok?r.json():d).catch(()=>d),ro=new ResizeObserver(()=>requestAnimationFrame(stone));
+Promise.all([load('picks.json',null),load('status.json',{}),load('log.json',[])]).then(([d,s,l])=>{if(!d){$('#list').innerHTML='<p class="empty">The inventory did not load. Refresh the page to try again.</p>';return}D=d;ST=s.repos||{};ST_DATE=s.checked||'';LOG=l;build();stone();ro.observe($('#stone'));document.fonts?.ready.then(()=>{});if(location.hash.length>1)go(location.hash.slice(1))});
+}
+</script>
+</body>
+</html>

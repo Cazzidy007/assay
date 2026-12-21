@@ -1,0 +1,74 @@
+name: Daily check
+
+on:
+  schedule:
+    # GitHub's timer sometimes skips a slot, so there are three. The first one that runs does the day's work.
+    - cron: "41 11 * * *"   # 5:41 in the morning in Austin (6:41 in summer)
+    - cron: "17 14 * * *"
+    - cron: "52 18 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: assay
+  cancel-in-progress: false
+
+jobs:
+  assay:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url || steps.deploy_again.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+
+      - name: Test the rules
+        run: python3 -m unittest discover -s tests -v
+
+      - name: Has today's check been done already?
+        id: look
+        run: |
+          if [ "${{ github.event_name }}" = "schedule" ] && grep -q "\"checked\": \"$(date -u +%F)\"" site/status.json; then
+            echo "todo=no" >> "$GITHUB_OUTPUT"
+          else
+            echo "todo=yes" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Refresh dates and look for candidates
+        if: steps.look.outputs.todo == 'yes'
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 scripts/update.py
+
+      - name: Save what was found
+        if: steps.look.outputs.todo == 'yes'
+        run: |
+          git config user.name "assay"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add site/status.json data/candidates.json
+          git diff --cached --quiet || git commit -m "Daily check, $(date -u +%F)"
+          git pull --rebase --quiet origin main
+          git push --quiet origin HEAD:main
+
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: site
+      - id: deploy
+        uses: actions/deploy-pages@v5
+        continue-on-error: true
+
+      # GitHub sometimes can't find the files it was handed a second ago. Give it a minute and ask again.
+      - if: steps.deploy.outcome == 'failure'
+        run: sleep 60
+      - id: deploy_again
+        if: steps.deploy.outcome == 'failure'
+        uses: actions/deploy-pages@v5
