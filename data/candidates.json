@@ -1,5 +1,10 @@
 {
- "seen": [],
+ "seen": [
+  "danielgatis/rembg",
+  "beancount/beancount",
+  "beancount/fava",
+  "OHF-Voice/piper1-gpl"
+ ],
  "waiting": [
   {
    "repo": "FinancePy-Org/FinancePy",

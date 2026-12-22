@@ -529,6 +529,72 @@
   ]
  },
  {
+  "id": "rembg",
+  "name": "Rembg",
+  "section": "content",
+  "shelf": "Images",
+  "verdict": "keep",
+  "what": "Removes the background from a photo on your own computer, leaving a clean cutout.",
+  "use": "Cut out a product, logo or headshot for a slide, flyer or listing without paying a web service.",
+  "catch": "The default model is 1 GB and needs a paid license for business use. Ask for isnet-general-use instead. Skip the two modes that upload images.",
+  "proof": "tested",
+  "proofNote": "We drew an object on a busy background. The isnet-general-use model matched its true outline 99.4%. The default model ran out of memory on our machine.",
+  "effort": "medium",
+  "repo": "danielgatis/rembg",
+  "url": "https://github.com/danielgatis/rembg",
+  "since": "2020",
+  "updated": "2026-12-21",
+  "people": 107,
+  "added": "2026-12-22",
+  "jobs": [
+   "Design something"
+  ]
+ },
+ {
+  "id": "beancount",
+  "name": "Beancount",
+  "section": "business",
+  "shelf": "Accounting",
+  "verdict": "keep",
+  "what": "Double-entry bookkeeping in plain text files, with a free web view called Fava for the reports.",
+  "use": "Keep books for a side business or household, or practice real debits and credits. Claude can write the entries for you.",
+  "catch": "There is no app to click through. Entries go in a text file, then Fava shows the balance sheet and income statement.",
+  "proof": "tested",
+  "proofNote": "A month of entries gave the bank balance and profit we worked out by hand. It caught both errors we planted: an unbalanced entry and a wrong balance.",
+  "effort": "medium",
+  "repo": "beancount/beancount",
+  "url": "https://github.com/beancount/beancount",
+  "since": "2008",
+  "updated": "2026-12-20",
+  "people": 109,
+  "added": "2026-12-22",
+  "jobs": [
+   "Keep the books"
+  ]
+ },
+ {
+  "id": "piper",
+  "name": "Piper",
+  "section": "content",
+  "shelf": "Voice",
+  "verdict": "keep",
+  "what": "Reads text aloud in a natural voice, on your own computer, with no account or fees.",
+  "use": "Make a voice-over for a training video or slides, or listen to a long document.",
+  "catch": "Each voice has its own license. For business use, pick one from the project's commercial-use list. The project is also looking for new maintainers.",
+  "proof": "tested",
+  "proofNote": "It read a sentence full of numbers. A separate speech-to-text tool heard it back word for word: revenue rose 12% to $4.2 million.",
+  "effort": "medium",
+  "repo": "OHF-Voice/piper1-gpl",
+  "url": "https://github.com/OHF-Voice/piper1-gpl",
+  "since": "2025",
+  "updated": "2026-12-18",
+  "people": 49,
+  "added": "2026-12-22",
+  "jobs": [
+   "Edit a video"
+  ]
+ },
+ {
   "id": "stockpyl",
   "name": "Stockpyl",
   "section": "business",
