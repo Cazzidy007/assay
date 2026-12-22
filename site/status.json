@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-21",
+ "checked": "2026-12-22",
  "repos": {
   "ArcReel/ArcReel": {
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   "Comfy-Org/ComfyUI": {
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   "DogInfantry/claude-skill-management-consultant-B1": {
    "updated": "2026-09-21"
@@ -20,6 +20,9 @@
    "updated": "2026-06-10"
   },
   "Nixtla/statsforecast": {
+   "updated": "2026-12-22"
+  },
+  "OHF-Voice/piper1-gpl": {
    "updated": "2026-12-18"
   },
   "Open-Systems-Pharmacology/PK-Sim": {
@@ -47,7 +50,7 @@
    "updated": "2026-12-21"
   },
   "WyattBlue/auto-editor": {
-   "updated": "2026-12-19"
+   "updated": "2026-12-22"
   },
   "aapersh/strategy-skills-for-claude": {
    "updated": "2026-09-08"
@@ -70,14 +73,20 @@
   "aphp/heemod": {
    "updated": "2025-06-16"
   },
+  "beancount/beancount": {
+   "updated": "2026-12-20"
+  },
   "blader/humanizer": {
    "updated": "2026-12-19"
   },
   "coreyhaines31/marketingskills": {
-   "updated": "2026-12-17"
+   "updated": "2026-12-22"
   },
   "cyanheads/clinicaltrialsgov-mcp-server": {
    "updated": "2026-12-16"
+  },
+  "danielgatis/rembg": {
+   "updated": "2026-12-21"
   },
   "deanpeters/Product-Manager-Skills": {
    "updated": "2026-12-11"
@@ -101,13 +110,13 @@
    "updated": "2026-12-18"
   },
   "google/or-tools": {
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   "hardikpandya/stop-slop": {
    "updated": "2026-03-17"
   },
   "harry0703/MoneyPrinterTurbo": {
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   "hesim-dev/hesim": {
    "updated": "2026-01-16"
@@ -116,10 +125,10 @@
    "updated": "2025-08-06"
   },
   "heygen-com/hyperframes": {
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   "karakeep-app/karakeep": {
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   "lfnovo/open-notebook": {
    "updated": "2026-12-18"
@@ -155,13 +164,13 @@
    "updated": "2026-12-14"
   },
   "santifer/career-ops": {
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   "shishir-iitkgp/tailor-resume-skill": {
    "updated": "2026-10-07"
   },
   "srbhr/Resume-Matcher": {
-   "updated": "2026-12-21"
+   "updated": "2026-12-22"
   },
   "wondelai/skills": {
    "updated": "2026-12-19"

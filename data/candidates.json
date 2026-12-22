@@ -7,6 +7,654 @@
  ],
  "waiting": [
   {
+   "repo": "JSONbored/awesome-claude",
+   "section": "general",
+   "about": "HeyClaude is a curated registry and distribution surface for Claude and AI-workflow assets: agents, MCP servers, skills, commands, hooks, rules, guides, tools, jobs, Raycast feeds, static data exports, and an npm MCP package.",
+   "license": "MIT",
+   "since": "2025-09-15",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "xingkongliang/skills-manager",
+   "section": "general",
+   "about": "A lightweight desktop app to manage, sync, and organize AI agent skills across 50+ coding tools — Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
+   "license": "MIT",
+   "since": "2026-03-02",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "michael-denyer/pstack-claude",
+   "section": "general",
+   "about": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for o",
+   "license": "MIT",
+   "since": "2026-05-26",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "sergebulaev/linkedin-skills",
+   "section": "general",
+   "about": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creativ",
+   "license": "MIT",
+   "since": "2026-04-14",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "zenstory-ai/oh-story",
+   "section": "general",
+   "about": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+   "license": "MIT",
+   "since": "2026-04-22",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "oliver-kriska/claude-elixir-phoenix",
+   "section": "general",
+   "about": "Claude Code plugin for Elixir/Phoenix/LiveView — 26 specialist agents, Iron Laws enforcement, and Tidewave MCP integration. Plan features with parallel research agents, execute with automatic verification, review with 4-agent parallel audit",
+   "license": "MIT",
+   "since": "2026-02-12",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "Klotzkette/claude-fuer-deutsches-recht",
+   "section": "general",
+   "about": "⚠️ Experimentelle Skill-Sammlung für deutsches Recht (Arbeits-, Gesellschafts-, Insolvenz-, Datenschutz-, Prozessrecht u.a.) – inzwischen verbessert und im Alltag getestet, aber weiterhin Experiment. Bitte selber ausprobieren, Issues/PRs wi",
+   "license": "Apache-2.0",
+   "since": "2026-05-18",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "alchaincyf/huashu-art-motion",
+   "section": "general",
+   "about": "艺术动画skill：35种艺术风格、9种解说语法，用代码让画动起来。",
+   "license": "MIT",
+   "since": "2026-10-06",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "alchaincyf/nuwa-skill",
+   "section": "general",
+   "about": "你想蒸馏的下一个员工，何必是同事。蒸馏任何人的思维方式——心智模型、决策启发式、表达DNA。Distill how anyone thinks.",
+   "license": "MIT",
+   "since": "2026-04-05",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "alchaincyf/huashu-design",
+   "section": "general",
+   "about": "Huashu Design 3.4 · 在 agent 里打一句话，拿回能交付的设计：网页 / App 原型 / App Store 宣传图 / 小红书图文 / 可编辑 PPTX / 动画 / 信息图 · 六个候选挑三个方向 · 92 种带样张的风格库 · 该是图的地方放真图 · HTML-native design skill for Claude Code, Codex, Cursor & any agent",
+   "license": "MIT",
+   "since": "2026-04-19",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "Will-hxw/drawio-diagram-builder",
+   "section": "general",
+   "about": "Portable agent skill for research-style editable draw.io diagrams and screenshot-driven refinement",
+   "license": "MIT",
+   "since": "2026-06-29",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "alchaincyf/huashu-md-html",
+   "section": "general",
+   "about": "md/html 双向流水线 · 三个能力一站式：万物→md / md→精美html / html→md。封装 markitdown + Pandoc + html-to-markdown + trafilatura。4 套反 AI slop 主题。Claude Code skill.",
+   "license": "MIT",
+   "since": "2026-05-09",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "lixiaoxiao9888-create/manju-laoli-skill",
+   "section": "content",
+   "about": "漫剧老李 AIGC 短剧全流程工业化 Skill V9.0.0｜动态精简指令编译（≤6000 字零分支）× 9 条烧钱 P0 硬门禁 × Seedance 2.6 / 2.5 / 2.0 全通跑 × 制片级迷你工作台（Range 点播 / 一键高光 / 剪映字幕轨）｜1 总控 + 10 子技能 · 55 份规则库 · 机检 C1~C41 · 11 项总检全绿",
+   "license": "MIT",
+   "since": "2026-08-15",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "palmier-io/palmier-pro",
+   "section": "content",
+   "about": "macOS video editor built for AI",
+   "license": "GPL-3.0",
+   "since": "2026-04-07",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "b-editor/beutl",
+   "section": "content",
+   "about": "Motion graphics & video compositing software where humans and AI agents edit the same timeline.",
+   "license": "MIT",
+   "since": "2020-10-27",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "WeftCut/WeftCut",
+   "section": "content",
+   "about": "Free, open-source AI video editor for macOS, Windows and Linux — drive the whole timeline from any MCP client.",
+   "license": "MIT",
+   "since": "2026-05-22",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "nodetool-ai/nodetool",
+   "section": "content",
+   "about": "Creative AI Studio",
+   "license": "AGPL-3.0",
+   "since": "2024-03-25",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "v-modal/vmodal_sdk_flutter",
+   "section": "content",
+   "about": "V- Modal AI: Visual Video / Image Search - Flutter Video SDK",
+   "license": "MIT",
+   "since": "2026-07-16",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "krillinai/OpenCreator",
+   "section": "content",
+   "about": "Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For y",
+   "license": "Apache-2.0",
+   "since": "2024-12-17",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "nexu-io/openmotion",
+   "section": "content",
+   "about": "The open-source Claude Motion & CapCut alternative. Turn a reference video into editable motion graphics with your brand kit. Export MP4s for YouTube, YouTube Shorts, Instagram Reels, and TikTok. A full-stack agentic video studio with 300+ ",
+   "license": "Apache-2.0",
+   "since": "2026-05-11",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "xixihhhh/hotclip",
+   "section": "content",
+   "about": "免费开源的 AI 剪辑 / 直播切片工具:长视频、直播回放、播客一键切成爆款竖屏短视频,直发抖音/快手/B站/小红书/视频号——AI 找高光金句、弹幕热度进爆点判断、自动加字幕、横屏转竖屏,本地运行无水印不上传 | Free open-source Opus Clip alternative, 100% local: AI clips long videos & livestream VODs into viral 9:16 shorts for TikTok & YouTu",
+   "license": "AGPL-3.0",
+   "since": "2026-07-04",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "0xsline/OpenChatCut",
+   "section": "content",
+   "about": "Open-source, local-first conversational AI video editor with a professional multi-track timeline, Agent Skills, MCP integration, and Remotion rendering.",
+   "license": "AGPL-3.0",
+   "since": "2026-07-15",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "ChatCut-Inc/agent-plugin",
+   "section": "content",
+   "about": "AI video editor for agents. ChatCut plugin and MCP server for Codex, ChatGPT, Claude Code, Cursor, Grok, Gemini CLI, WorkBuddy, Doubao Work and Qwen Work: edit your own footage by chatting, add captions and subtitles, remove silences and fi",
+   "license": "Apache-2.0",
+   "since": "2026-06-25",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "ronak-create/FableCut",
+   "section": "content",
+   "about": "Zero-dependency browser video editor that AI agents can drive — JSON timeline, MCP + REST, live-reloading UI",
+   "license": "MIT",
+   "since": "2026-07-06",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "mutonby/openshorts",
+   "section": "content",
+   "about": "Open source AI clip generator: turns long videos into viral 9:16 shorts with AI moment detection, face tracking, subtitles and dubbing. Self-host free with Docker (MIT), or use the cloud with GPU speed from $12/mo. MCP server and API for AI",
+   "license": "MIT",
+   "since": "2025-12-19",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "KyaniteLabs/kinocut",
+   "section": "content",
+   "about": "Guardrailed video editing MCP server for AI agents. FFmpeg, Hyperframes, repurposing tools, Python client, and CLI. Local, fast, free.",
+   "license": "Apache-2.0",
+   "since": "2026-03-21",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "hetpatel-11/Adobe_Premiere_Pro_MCP",
+   "section": "content",
+   "about": "Adobe Premiere Pro MCP. Tools for AI-driven video editing via MCP, for Codex, Claude, and other MCP clients.",
+   "license": "MIT",
+   "since": "2025-07-07",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "Anil-matcha/AI-Youtube-Shorts-Generator",
+   "section": "content",
+   "about": "Open-source alternative to Opus Clip, Vidyo.ai, Klap & SubMagic. Turn long-form YouTube videos into viral 9:16 shorts using LLM highlight detection, Whisper transcription, and auto vertical cropping — free, no watermarks, no per-clip credit",
+   "license": "MIT",
+   "since": "2024-06-28",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "pireel/pireel",
+   "section": "content",
+   "about": "Open-source AI video editor: captions, cuts, B-roll, export to Premiere and DaVinci. Drive it from any AI agent over MCP. A CapCut and ChatCut alternative.",
+   "license": "AGPL-3.0",
+   "since": "2026-07-20",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "debpalash/VoiceStudio",
+   "section": "content",
+   "about": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+   "license": "AGPL-3.0",
+   "since": "2026-04-09",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "unslothai/unsloth",
+   "section": "content",
+   "about": "Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.",
+   "license": "Apache-2.0",
+   "since": "2023-11-29",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "dograh-hq/dograh",
+   "section": "content",
+   "about": "Open source voice AI platform. Self-hosted alternative to Vapi and Retell. On Prem, BYOK across  Speech to Speech or LLM/STT/TTS, with a visual workflow builder, MCP native and telephony support.",
+   "license": "BSD-2-Clause",
+   "since": "2025-09-09",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "sgl-project/sglang-omni",
+   "section": "content",
+   "about": "High Performance Serving Runtime For Interactive Super Intelligence System",
+   "license": "Apache-2.0",
+   "since": "2026-01-07",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "shivammehta25/Matcha-TTS",
+   "section": "content",
+   "about": "[ICASSP 2024] 🍵 Matcha-TTS: A fast TTS architecture with conditional flow matching",
+   "license": "MIT",
+   "since": "2023-09-05",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "leemysw/yovoice",
+   "section": "content",
+   "about": "Open-source local AI audio & music studio for macOS & Windows. TTS, voice cloning, songs with lyrics, and multi-track scores — 100% offline, zero API fees.",
+   "license": "Apache-2.0",
+   "since": "2026-09-15",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "pollinations/pollinations",
+   "section": "content",
+   "about": "Your Friendly Open-Source Gen-AI Platform",
+   "license": "MIT",
+   "since": "2021-04-15",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "0xS4N4TG/papercut-explainer",
+   "section": "content",
+   "about": "Short vertical cut-paper explainer reels, made by your coding agent. Nine Agent Skills plus a Remotion library. Works with Claude Code, OpenCode, Codex, Gemini CLI, Cursor, Copilot and more.",
+   "license": "MIT",
+   "since": "2026-10-13",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "leon-ai/leon",
+   "section": "content",
+   "about": "🧠 Leon is your open-source personal assistant.",
+   "license": "MIT",
+   "since": "2019-02-10",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "tornikegomareli/Talkify",
+   "section": "content",
+   "about": "Lightning-fast, free, local first voice dictation for macOS with on-device transcription",
+   "license": "MIT",
+   "since": "2026-08-05",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "rsxdalv/TTS-WebUI",
+   "section": "content",
+   "about": "A single Gradio + React WebUI with extensions for ACE-Step, OmniVoice, Kimi Audio, Piper TTS, GPT-SoVITS, CosyVoice, XTTSv2, DIA, Kokoro, OpenVoice, ParlerTTS, Stable Audio, MMS, StyleTTS2, MAGNet, AudioGen, MusicGen, Tortoise, RVC, Vocos, ",
+   "license": "MIT",
+   "since": "2023-04-27",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "canberk7/ema-lightning",
+   "section": "content",
+   "about": "Tiny, fast and accurate Turkish text-to-speech. 8.6M parameters, 0.92% WER on Freya-TR-Eval, first audio in ~4 ms and 1,300× real time on one GPU. Streams audio, batches many callers on one GPU, and runs offline on a GPU or CPU.",
+   "license": "Apache-2.0",
+   "since": "2026-10-05",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "elevenlabs/elevenlabs-python",
+   "section": "content",
+   "about": "The official Python SDK for the ElevenLabs API.",
+   "license": "MIT",
+   "since": "2023-03-26",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "elevenlabs/elevenlabs-js",
+   "section": "content",
+   "about": "The official JavaScript (Node) library for the ElevenLabs API.",
+   "license": "MIT",
+   "since": "2023-12-12",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "RHVoice/RHVoice",
+   "section": "content",
+   "about": "a free and open source speech synthesizer for Russian and other languages",
+   "license": "GPL-2.0",
+   "since": "2010-07-28",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "DenisovAV/flutter_edge_ai",
+   "section": "content",
+   "about": "On-device AI for Flutter — Gemma and other LLMs, multimodal, function calling, embeddings, RAG and speech on Android, iOS, Web, macOS, Windows and Linux.",
+   "license": "MIT",
+   "since": "2024-04-02",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "jianchang512/pyvideotrans",
+   "section": "content",
+   "about": "Translate the video from one language to another and embed dubbing & subtitles.",
+   "license": "GPL-3.0",
+   "since": "2023-10-02",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "k2-fsa/sherpa-onnx",
+   "section": "content",
+   "about": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, ",
+   "license": "Apache-2.0",
+   "since": "2022-09-01",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "lukaszliniewicz/Pandrator",
+   "section": "content",
+   "about": "Turn PDFs and EPUBs into audiobooks; subtitles or videos into dubbed videos (including translation), and more. For free. Pandrator uses local models, including voice-cloning (instant, RVC-enhanced, XTTS fine-tuning) and LLM processing. It a",
+   "license": "MIT",
+   "since": "2024-03-20",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "mirli-ai/soundbox",
+   "section": "content",
+   "about": "Free, open-source alternative to ElevenLabs and Suno: AI sound effects, music with lyrics, text-to-speech and voice cloning from open-weight models. Desktop app for Windows, macOS and Linux, an HTTP API, and a 49-tool MCP server with skills",
+   "license": "MIT",
+   "since": "2026-10-13",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "PowerBeef/Vocello",
+   "section": "content",
+   "about": "Vocello: a private voice studio for Apple Silicon. Write a script, pick or describe a voice, and generate speech locally on your Mac and iPhone. Native Swift and MLX, no Python, no cloud. Mac app, command line, and iPhone app on the App Sto",
+   "license": "MIT",
+   "since": "2026-02-21",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "espeak-ng/espeak-ng",
+   "section": "content",
+   "about": "eSpeak NG is an open source speech synthesizer that supports more than hundred languages and accents.",
+   "license": "GPL-3.0",
+   "since": "2015-12-08",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "pnnbao97/VieNeu-TTS",
+   "section": "content",
+   "about": "Vietnamese TTS with instant voice cloning • On-device • Real-time CPU inference • 48kHz audio quality • Chuyển văn bản thành giọng nói tiếng Việt • Text to speech tiếng Việt • TTS tiếng Việt ",
+   "license": "Apache-2.0",
+   "since": "2025-10-28",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "dream-num/univer",
+   "section": "content",
+   "about": "Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.",
+   "license": "Apache-2.0",
+   "since": "2022-09-29",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "hugohe3/ppt-master",
+   "section": "content",
+   "about": "AI turns documents or topics into real, native PowerPoint decks—with native shapes, transitions and animations, data-backed charts and tables on demand, audio narration from speaker notes, and support for your own .pptx templates. · by Hugo",
+   "license": "MIT",
+   "since": "2025-12-10",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "workhold/doca",
+   "section": "content",
+   "about": "Doca｜开源文档管理与知识库，支持多人协同编辑、在线文档、Markdown、表格、幻灯片、画布和 AI 助手。Self-hosted document management, knowledge base & real-time collaborative editing for individuals and small teams.",
+   "license": "MIT",
+   "since": "2026-09-27",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "iOfficeAI/OfficeCLI",
+   "section": "content",
+   "about": "OfficeCLI is the first and best Office suite  purpose-built for AI agents to read, edit, and automate Word, Excel, and PowerPoint files. Free, open-source, single binary, no Office installation required.",
+   "license": "Apache-2.0",
+   "since": "2026-03-15",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "presenton/presenton",
+   "section": "content",
+   "about": "Open-Source AI Presentation Generator and API (Gamma, Canva, Beautiful AI, Decktopus, Presentations AI Alternative)",
+   "license": "Apache-2.0",
+   "since": "2025-05-10",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "pipipi-pikachu/PPTist",
+   "section": "content",
+   "about": "PowerPoint-ist（/'pauəpɔintist/）, An online presentation application that replicates most of the commonly used features of MS PowerPoint, allowing for the editing and presentation of PPT online. It also supports AIPPT and local PPTX file pre",
+   "license": "AGPL-3.0",
+   "since": "2020-12-10",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "officecli/officedex",
+   "section": "content",
+   "about": "Free, open-source AI Office desktop workspace for macOS & Windows. A local-first Microsoft Office alternative for Word (.docx), Excel (.xlsx), and PowerPoint (.pptx). Edit native files with BYOK & hosted runtime options. Automate with Offic",
+   "license": "GPL-3.0",
+   "since": "2026-05-18",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "receptron/mulmocast-cli",
+   "section": "content",
+   "about": "AI-powered podcast & video generator.",
+   "license": "AGPL-3.0",
+   "since": "2025-04-18",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "microsoft/ResearchStudio",
+   "section": "content",
+   "about": "ResearchStudio: Our AI co-author, from research problem to final publication.",
+   "license": "MIT",
+   "since": "2026-04-27",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "pingdotgg/t3code",
+   "section": "content",
+   "about": "The best way to control Claude Code, Codex and more from any computer or phone",
+   "license": "MIT",
+   "since": "2026-02-08",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "open-kitty/spec-kitty",
+   "section": "content",
+   "about": "Open-source CLI for spec-driven development with AI coding agents. Keeps specs, plans, work packages, reviews and merge decisions in your Git repository and runs agents in parallel in isolated worktrees. Works with Claude Code, Codex, Curso",
+   "license": "MIT",
+   "since": "2025-10-09",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "timwuhaotian/the-pair",
+   "section": "content",
+   "about": "Open-source AI pair programming desktop app: a read-only Mentor and an Executor agent cross-check each other's code to catch AI mistakes before they land. Bring any model — Claude, GPT, Gemini, Kimi, GLM, Qwen or local Ollama. No agent CLI ",
+   "license": "Apache-2.0",
+   "since": "2026-03-22",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "Juwan-Hwang/Zephyr",
+   "section": "content",
+   "about": "Zephyr: A modern, lightweight, and secure Mihomo / Clash Meta GUI client built with Tauri and Rust.",
+   "license": "MIT",
+   "since": "2026-03-30",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "chaitin/MonkeyAI",
+   "section": "content",
+   "about": "AI workspace for teams",
+   "license": "AGPL-3.0",
+   "since": "2025-06-25",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "LodyAI/Lody",
+   "section": "content",
+   "about": "Share coding agents with your team on phone and desktop",
+   "license": "Apache-2.0",
+   "since": "2026-08-07",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "vibex-ai/vibex",
+   "section": "content",
+   "about": "Your agents. Your workspace. Your control—from prompt to commit, desktop to terminal to mobile. Works with Codex, Claude Code, OpenCode, Pi, Grok, DeepSeek Harness, Antigravity, and many more through ACP.",
+   "license": "AGPL-3.0",
+   "since": "2026-07-30",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "upstash/context7",
+   "section": "content",
+   "about": "Context7 Platform -- Up-to-date docs for AI agents",
+   "license": "MIT",
+   "since": "2025-03-26",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "cabloy/cabloy",
+   "section": "content",
+   "about": "Cabloy is a Node.js fullstack framework for AI-native vibe coding and spec-driven development, with agent-driven business automation through MCP.",
+   "license": "MIT",
+   "since": "2018-01-14",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "avibe-bot/avibe",
+   "section": "content",
+   "about": "Make your computer a home for your AI partner. Avibe is the local-first Agent OS, with desktop apps for Mac and Windows, an iPhone app, and a command line for Linux. Vibey, its built-in AI partner, works out of the box, and developers can r",
+   "license": "MIT",
+   "since": "2025-08-09",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "jazzenchen/agent-hud-open",
+   "section": "content",
+   "about": "A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.",
+   "license": "Apache-2.0",
+   "since": "2026-10-22",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "spacering-net/codeg",
+   "section": "content",
+   "about": "Collaborative multi-agent AI coding workspace: aggregate sessions from Claude Code, Codex, OpenCode, Pi, Grok, Antigravity, etc. Desktop app, self-hosted server, or Docker.",
+   "license": "Apache-2.0",
+   "since": "2026-02-09",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "kdlbs/kandev",
+   "section": "content",
+   "about": "AI Kanban & Development Environment. Orchestrate multiple agents, review changes, open PRs. Multi-provider, self-hostable, no telemetry.",
+   "license": "AGPL-3.0",
+   "since": "2026-01-09",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "agent-of-empires/agent-of-empires",
+   "section": "content",
+   "about": "Manage multiple Claude Code, OpenCode agents from either TUI or Web for easy access on mobile. Also supports Mistral Vibe, Codex CLI, Gemini CLI, Pi.dev, Copilot CLI, Factory Droid Coding.",
+   "license": "MIT",
+   "since": "2026-01-09",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "jipika/WaifuX",
+   "section": "content",
+   "about": "macos (mac) Wallhaven · MotionBG · Anime | 壁纸 · 动态壁纸 · 番剧",
+   "license": "GPL-3.0",
+   "since": "2026-03-30",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "openBitFun/OpenBitFun",
+   "section": "content",
+   "about": "OpenBitFun combines a high-performance agent runtime written in Rust with a polished desktop application. It pairs the depth of a Code Agent with open, general-purpose capabilities for work beyond software development.",
+   "license": "MIT",
+   "since": "2026-02-02",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "Muvon/octomind",
+   "section": "content",
+   "about": "Open-source AI coding agent and agent runtime: one binary, any model, MCP-native. Runs in terminal, CI, or as a daemon.",
+   "license": "Apache-2.0",
+   "since": "2025-06-01",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "modu-ai/moai-adk",
+   "section": "content",
+   "about": "Agentic development kit for Claude Code — one moai skill runs plan → implement → verify → independent review → land. NeXT-Flow card ledger, parallel lanes in git worktrees, safety hooks, Claude×GLM. Single Rust binary for macOS, Linux and W",
+   "license": "Apache-2.0",
+   "since": "2025-09-16",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "TencentCloudBase/CloudBase-AI-Toolkit",
+   "section": "content",
+   "about": "Backend for AI Agents — Database, Auth, Functions,Storage,Hosting via Plugin, Skills & MCP.",
+   "license": "MIT",
+   "since": "2025-05-23",
+   "found": "2026-12-22"
+  },
+  {
+   "repo": "CodebuffAI/freebuff",
+   "section": "content",
+   "about": "Free unlimited AI coding agent for desktop, terminal (CLI), browser, and full-stack app deployment — plus Buffy personal AI assistant. Used by 1M+ developers.",
+   "license": "Apache-2.0",
+   "since": "2024-07-09",
+   "found": "2026-12-22"
+  },
+  {
    "repo": "FinancePy-Org/FinancePy",
    "section": "business",
    "about": "A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives. ",
@@ -316,654 +964,6 @@
    "about": "Flutter AI Skills and Rules for Claude, Codex, Cursor, and Other AI-Powered IDEs",
    "license": "MIT",
    "since": "2025-04-22",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "zenbu-labs/terminal-browser",
-   "section": "general",
-   "about": "A real browser inside your terminal",
-   "license": "MIT",
-   "since": "2026-07-06",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "karanb192/awesome-claude-skills",
-   "section": "general",
-   "about": "🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, document processing, and more. Community-driven, actively maintained.",
-   "license": "MIT",
-   "since": "2025-10-21",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "gosom/google-maps-scraper",
-   "section": "general",
-   "about": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP",
-   "license": "MIT",
-   "since": "2023-04-22",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "arpitg1304/robotics-agent-skills",
-   "section": "general",
-   "about": "Agent skills that make AI coding assistants write production-grade robotics software: ROS 2/ROS 1, perception, testing, bringup, security, LeRobot, imitation and reinforcement learning, MuJoCo and Isaac Sim. Plus a harness that verifies rob",
-   "license": "Apache-2.0",
-   "since": "2026-02-26",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "instavm/coderunner",
-   "section": "general",
-   "about": "A secure & private sandboxed assistant for your own devices",
-   "license": "Apache-2.0",
-   "since": "2025-06-23",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "mohitagw15856/pm-claude-skills",
-   "section": "general",
-   "about": "1,868 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, ",
-   "license": "MIT",
-   "since": "2026-01-29",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "WenyuChiou/awesome-agentic-ai-zh",
-   "section": "general",
-   "about": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。",
-   "license": "MIT",
-   "since": "2026-05-04",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "cbrock84/headcount",
-   "section": "general",
-   "about": "An agent organization structured as a company — 15+ departments, 125+ skills, each independently installable, citing the standards and regulators that settle the question. Runs in Claude Code and ChatGPT.",
-   "license": "MIT",
-   "since": "2026-08-28",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "juliobsz/skills",
-   "section": "general",
-   "about": "An agent skill that builds award-caliber websites from one line",
-   "license": "MIT",
-   "since": "2026-10-12",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "AIDevGTM/gtm-cofounder",
-   "section": "general",
-   "about": "#1 Product of The Day @ Product Hunt. The GTM co-founder you don't have. Open-source GTM Agent Skills for developer tools and AI products, for founders, GTM hires, and founding AEs: positioning, first users, launch, pricing. Sharpened by Fr",
-   "license": "MIT",
-   "since": "2026-07-24",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "KnowifyLab/Understand-Anything",
-   "section": "general",
-   "about": "Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.",
-   "license": "MIT",
-   "since": "2026-03-15",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "VoltAgent/claude-code-skills",
-   "section": "general",
-   "about": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
-   "license": "MIT",
-   "since": "2025-10-28",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "frankxai/awesome-motion-design-agent-skills",
-   "section": "general",
-   "about": "Curated motion design agent skills: GSAP, Motion, Remotion, Lottie and Rive for web animation, programmatic video and motion QA. Installable in Claude Code, Codex, Copilot.",
-   "license": "CC0-1.0",
-   "since": "2026-06-18",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "qbeka/jev-job-search",
-   "section": "general",
-   "about": "Find software internships and new-grad jobs, fill the application forms, check every answer on the page, and send the ones you approve. JEV decides, code acts, Claude writes. Runs on your machine with Claude Code.",
-   "license": "MIT",
-   "since": "2026-10-02",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "CherryHQ/cherry-studio",
-   "section": "general",
-   "about": "Your AI workspace for models, agents, and productivity.",
-   "license": "AGPL-3.0",
-   "since": "2024-05-24",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "heilcheng/awesome-agent-skills",
-   "section": "general",
-   "about": "Tutorials, Guides and Agent Skills Directories",
-   "license": "MIT",
-   "since": "2025-12-29",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "majiayu000/spellbook",
-   "section": "general",
-   "about": "Cross-runtime skills for Claude Code, Codex, and multi-agent workflows.",
-   "license": "MIT",
-   "since": "2025-12-09",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "aicodedecode/awesome-muse-skills",
-   "section": "general",
-   "about": "A community catalog of 2,384 agent skills for Meta's Muse personal assistant — curated, safety-reviewed, and free to use. You can use for any agents. ",
-   "license": "MIT",
-   "since": "2026-09-26",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "coco-research/coco",
-   "section": "general",
-   "about": "Summon an advisory board of expert personas, plus agent skills and slash commands, for Claude Code, Cursor, Codex and other AI coding tools.",
-   "license": "Apache-2.0",
-   "since": "2026-04-25",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "coreyhaines31/makerskills",
-   "section": "general",
-   "about": "AI agent skills for the personal operator's craft — decisions, research, second-brain, content rotation, scenario modeling, and meta-skills to author more. Works with Claude Code, Codex, Cursor.",
-   "license": "MIT",
-   "since": "2026-06-03",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "huytieu/COG-second-brain",
-   "section": "general",
-   "about": "Self-evolving second brain with 35 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its own homework. Plus paired anti-slop design skills for marketing and product UI.",
-   "license": "MIT",
-   "since": "2025-10-15",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "OpenSenseNova/SenseNova-Skills",
-   "section": "general",
-   "about": "Modular SenseNova skills for building AI-powered office assistants and productivity workflows",
-   "license": "MIT",
-   "since": "2026-04-14",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "career-ops-hq/career-ops",
-   "section": "general",
-   "about": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps inte",
-   "license": "MIT",
-   "since": "2026-04-04",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "can4hou6joeng4/boss-agent-cli",
-   "section": "general",
-   "about": "A schema-driven BOSS Zhipin CLI and MCP harness with structured JSON, resumable workflows, and platform-risk stop controls.",
-   "license": "MIT",
-   "since": "2026-03-20",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "ai-job-search-dev/ai-job-search",
-   "section": "general",
-   "about": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
-   "license": "MIT",
-   "since": "2026-03-18",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "magicapple123/ResumeForge",
-   "section": "general",
-   "about": "简历通ResumeForge: a professional resume editor with a local AI workbench — fine-grained layout and typography control, a fact ledger that blocks fabrication, multi-format export, plus job tracking, mock interviews, an application desk and job",
-   "license": "Apache-2.0",
-   "since": "2026-08-18",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "Gsync/jobsync",
-   "section": "general",
-   "about": "Job application tracker and AI-powered job search assistant. Helps job seekers manage their search journey with AI resume review, job matching, task logging, and application analytics, all while keeping your data private.",
-   "license": "MIT",
-   "since": "2024-05-21",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "hua1995116/react-resume-site",
-   "section": "general",
-   "about": "木及简历，一款markdown的在线简历工具。 https://www.mujicv.com",
-   "license": "GPL-3.0",
-   "since": "2021-02-19",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "OrderG-X/dsh-design-studio",
-   "section": "general",
-   "about": "DeepSeek Harness AI 设计工作台｜一句话出三版，点选编辑，逐像素比对转代码。155 套模板、168 个组件、1,506 个图标、9 种代码目标。AI design studio for DSH with live previews, visual editing and pixel-checked code handoff.",
-   "license": "MIT",
-   "since": "2026-10-19",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "yunanwg/brilliant-CV",
-   "section": "general",
-   "about": "💼 another CV template for your job application, yet powered by Typst and more",
-   "license": "Apache-2.0",
-   "since": "2023-04-28",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "mitchelloharawild/vitae",
-   "section": "general",
-   "about": "R Markdown Résumés and CVs",
-   "license": "GPL-3.0",
-   "since": "2018-11-21",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "visiky/resume",
-   "section": "general",
-   "about": "🚀 在线简历生成器",
-   "license": "MIT",
-   "since": "2017-03-19",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "mldangelo/personal-site",
-   "section": "general",
-   "about": "My personal website - built with Next for Static-Export, and GitHub Pages.",
-   "license": "MIT",
-   "since": "2014-11-14",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "guilhermeborgesbastos/live-resume",
-   "section": "general",
-   "about": "简历模版 Create a professional website & resume that highlights your skills and experience, with a built-in AI assistant that lets visitors ask questions about your background, certifications, and articles.",
-   "license": "MIT",
-   "since": "2020-03-29",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "guilyx/awesome-github-pages-portfolios",
-   "section": "general",
-   "about": "😎 A curated list of awesome github pages porfolio templates 📝",
-   "license": "CC0-1.0",
-   "since": "2020-08-11",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "AienTech/dossier",
-   "section": "general",
-   "about": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
-   "license": "AGPL-3.0",
-   "since": "2026-10-03",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "yamlresume/yamlresume",
-   "section": "general",
-   "about": "Resumes as code in YAML, brought to you with ❤️ by PPResume.",
-   "license": "MIT",
-   "since": "2025-04-09",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "feder-cr/Jobs_Applier_AI_Agent",
-   "section": "general",
-   "about": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",
-   "license": "MIT",
-   "since": "2024-08-04",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "devcelio/resume-template",
-   "section": "general",
-   "about": "Agent skills plugin to write, tailor and compile ATS-friendly LaTeX resumes.",
-   "license": "Apache-2.0",
-   "since": "2025-08-14",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "axoviq-ai/synthadoc",
-   "section": "general",
-   "about": "Synthadoc: An open-source LLM knowledge compilation engine that turns raw documents into structured, local-first wikis. A transparent, human-readable alternative to traditional RAG, which can be self-managed and self-improved without the us",
-   "license": "AGPL-3.0",
-   "since": "2026-04-11",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "silverbulletmd/silverbullet",
-   "section": "general",
-   "about": "The malleable knowledge base for you and your team. Powered by Markdown and Lua.",
-   "license": "MIT",
-   "since": "2022-02-16",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "cropflre/nowen-note",
-   "section": "general",
-   "about": "Self-hosted, offline-first workspace: Rich Text & Markdown, native Office (Word/Excel/PPT), finance & asset tracking, mind maps, tasks, journals, AI Copilot, RAG & MCP on Docker/NAS. | 开源自托管全能工作台：富文本/Markdown、原生 Office、记账与物品资产、脑图/任务/日记、AI 副",
-   "license": "GPL-3.0",
-   "since": "2026-02-12",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "davekilleen/Dex",
-   "section": "general",
-   "about": "Your AI Chief of Staff — a personal operating system starter kit that adapts to your role. No coding required.",
-   "license": "MIT",
-   "since": "2026-01-26",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "SamurAIGPT/llm-wiki-agent",
-   "section": "general",
-   "about": "A personal knowledge base that builds and maintains itself. Drop in sources — Claude (or Codex/Gemini) reads them, extracts knowledge, and maintains a persistent interlinked wiki. Works with Claude Code, Codex, OpenCode, Gemini CLI. No API ",
-   "license": "MIT",
-   "since": "2023-04-21",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "Robinson-AI-Lab/FridayOS1.0",
-   "section": "general",
-   "about": "Local-first AI second brain & personal knowledge management: Six-Brain Markdown blueprint, Obsidian example vault, offline deployment and bilingual guides. 六脑方法 · 本地知识管理",
-   "license": "MIT",
-   "since": "2026-06-09",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "codexu/note-gen",
-   "section": "general",
-   "about": "Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.",
-   "license": "GPL-3.0",
-   "since": "2024-08-06",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "AgriciDaniel/claude-obsidian",
-   "section": "general",
-   "about": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open",
-   "license": "MIT",
-   "since": "2026-04-07",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "eugeniughelbur/obsidian-second-brain",
-   "section": "general",
-   "about": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 48 commands: semantic search",
-   "license": "MIT",
-   "since": "2026-03-24",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "EXXETA/exxperts",
-   "section": "general",
-   "about": "A free, open-source AI workspace for your desktop. Each project gets its own room that learns as you chat. Bring your files, connect your tools, automate tasks and switch AI models without starting over.",
-   "license": "Apache-2.0",
-   "since": "2026-07-07",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "crow-hq/llm-wiki-v2",
-   "section": "general",
-   "about": "An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only writes. Filing takes 63% fewer LLM tokens tha",
-   "license": "AGPL-3.0",
-   "since": "2026-09-24",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "memex-lab/memex",
-   "section": "general",
-   "about": "Open-source, local-first AI journal app for iOS and Android. Capture text, photos, and voice — AI agents organize them into timeline cards and insights. Your data stays on your device. Bring your own LLM (OpenAI, Claude, Gemini, Ollama, and",
-   "license": "GPL-3.0",
-   "since": "2026-03-11",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "rahilp/second-brain-cloudflare",
-   "section": "general",
-   "about": "One memory layer, every AI tool. Store anything once — recall it in Claude, ChatGPT, Cursor, or any MCP client. Self-hosted on Cloudflare's free tier.",
-   "license": "MIT",
-   "since": "2026-05-09",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "goniszewski/grimoire",
-   "section": "general",
-   "about": "Bookmark manager for the wizards 🧙",
-   "license": "MIT",
-   "since": "2023-06-22",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "hhyqhh/inno-agent",
-   "section": "general",
-   "about": "An open-source personal learning agent with three-layer memory (learner profile / wiki knowledge base / cross-conversation recall), a proactive scheduler, personal IM channels, and a workspace-scoped Practice Lab — built on the Pi SDK.",
-   "license": "MIT",
-   "since": "2026-05-28",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "Fergana-Labs/stash",
-   "section": "general",
-   "about": "Open-source infrastructure for agents that learn from experience. Capture production traces and turn lessons into reusable knowledge and skills.",
-   "license": "MIT",
-   "since": "2026-02-12",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "helloianneo/obsidian-ai-second-brain",
-   "section": "general",
-   "about": "Obsidian + Claude AI 个人知识库完整搭建指南 | 基于 Karpathy LLM Wiki 方法论 | 4 阶段 12 步 | 不用写代码",
-   "license": "MIT",
-   "since": "2026-04-13",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "swarmclawai/swarmvault",
-   "section": "general",
-   "about": "The local-first LLM Wiki: open-source knowledge graph builder, RAG knowledge base, and agent memory store. Built on Andrej Karpathy's pattern. An Obsidian alternative for personal knowledge management, AI second brain, and durable Claude Co",
-   "license": "MIT",
-   "since": "2026-04-06",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "eclaire-labs/eclaire",
-   "section": "general",
-   "about": "Local-first, open-source AI assistant for your data. Unify tasks, notes, docs, photos, and bookmarks. Private, self-hosted, and extensible via APIs.",
-   "license": "MIT",
-   "since": "2025-09-02",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "C4illin/ConvertX",
-   "section": "general",
-   "about": "💾 Self-hosted online file converter. Supports 1000+ formats ⚙️",
-   "license": "AGPL-3.0",
-   "since": "2024-04-07",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "EvotecIT/OfficeIMO",
-   "section": "general",
-   "about": "MIT-licensed, COM-free .NET libraries for creating, reading, editing, converting, rendering, and extracting Office, PDF, email, OneNote, and text formats.",
-   "license": "MIT",
-   "since": "2021-12-22",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "SylphxAI/anymd",
-   "section": "general",
-   "about": "Any file → clean Markdown for AI agents: PDF, Word, PowerPoint, Excel, EPUB, HTML and web pages, images (OCR), audio and video (metadata, subtitles, transcripts). A fast Rust MCP server and CLI that runs on your machine. No API key.",
-   "license": "MIT",
-   "since": "2025-04-04",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "chrisryugj/kordoc",
-   "section": "general",
-   "about": "📄 한국 공문서를 AI가 읽고 쓰게 합니다. HWP·HWPX·PDF·오피스·스캔 이미지를 Markdown으로, Markdown을 HWPX 공문서로 바꾸고 양식 채우기·신구대조·서식 보존 편집까지. 라이브러리·CLI·MCP 서버 | Korean documents for AI: HWP, HWPX, PDF, Office and scans to Markdown, and Markdown back to HWPX. Library, CLI ",
-   "license": "MIT",
-   "since": "2026-03-28",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "zelon88/HRConvert2",
-   "section": "general",
-   "about": "A self-hosted, resource aware file conversion server supporting 530+ formats in 26 languages.",
-   "license": "GPL-3.0",
-   "since": "2018-02-24",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "Hyacinthe-primus/File-Converter-Pro",
-   "section": "general",
-   "about": "Offline all-in-one file converter for Windows. Converts documents, images, audio and video locally. No uploads, no internet, no dependencies. Built with Python & PySide6. Features dark/light theme, stats dashboard, achievements, and multi-e",
-   "license": "GPL-3.0",
-   "since": "2026-04-04",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "datalab-to/marker",
-   "section": "general",
-   "about": "Convert PDF to markdown + JSON quickly with high accuracy",
-   "license": "Apache-2.0",
-   "since": "2023-10-30",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "pandoc/dockerfiles",
-   "section": "general",
-   "about": "Dockerfiles for various pandoc images",
-   "license": "GPL-2.0",
-   "since": "2019-01-29",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "ibrahimqureshae/mdflux",
-   "section": "general",
-   "about": "Turn any document into clean, AI-ready Markdown. Local-first desktop app: reads scanned PDFs, batches folders, runs offline, and uses far fewer tokens than vision models.",
-   "license": "MIT",
-   "since": "2026-06-21",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "openfilm/openfilm",
-   "section": "content",
-   "about": "The open source AI video agent: turns any coding agent into a video agent, with editors to change anything it makes.",
-   "license": "MIT",
-   "since": "2026-10-04",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "digitalsamba/agent-video-toolkit",
-   "section": "content",
-   "about": "Make videos with your coding agent: script, AI voiceover, music, video clips and render, on open-source models that cost cents",
-   "license": "MIT",
-   "since": "2025-12-09",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "WhiteTowerAI/ohmygame",
-   "section": "content",
-   "about": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
-   "license": "Apache-2.0",
-   "since": "2026-08-11",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "mrbizarro/Phosphene",
-   "section": "content",
-   "about": "Phosphene is a free, open-source Mac app for making AI videos, pictures, speech and songs offline. Run LTX-2.5 and MiniMax H3 (Hailuo) locally on Apple Silicon: text-to-video and image-to-video with sound, lip-sync, character LoRA training.",
-   "license": "MIT",
-   "since": "2026-04-29",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "omnichar/OmniChar",
-   "section": "content",
-   "about": "Open-source character LoRA trainer and studio. Train on FLUX.2, Ideogram 4.6, Krea 2, Z-Image, MOSS-Image, MiniMax H3 and LTX-2.5 on your own GPU or in the cloud, generate on a node canvas, and package each character as one .char.",
-   "license": "GPL-3.0",
-   "since": "2026-06-11",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "zaylora/video-canvas",
-   "section": "content",
-   "about": "连镜：开源 AI 视频创作工作台：用无限画布连接图片、视频和音频生成流程，支持多模型、AI Agent 和私有部署。",
-   "license": "MIT",
-   "since": "2026-09-28",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "aqm857886159/Nomi",
-   "section": "content",
-   "about": "Local-first AI filmmaking & infinite-canvas studio for macOS & Windows — script, storyboard, Seedance/Kling/Nano Banana/MAGI-2/HappyWan generation, timeline & MCP.",
-   "license": "AGPL-3.0",
-   "since": "2026-05-04",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "zenstory-ai/drama-skills",
-   "section": "content",
-   "about": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics",
-   "license": "MIT",
-   "since": "2026-07-16",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "LearnPrompt/awesome-seedance",
-   "section": "content",
-   "about": "🎬 Evidence-led Seedance 2.5 / 2.0 prompt library: 1000+ cases traced to original posts, 490+ cross-model retest runs, 27 copy-ready templates, 80+ installable AI-video Skills. Synced daily from goodcase.ai. EN / 中文 / 日本語.",
-   "license": "MIT",
-   "since": "2026-08-26",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "HaD0Yun/CozyClay",
-   "section": "content",
-   "about": "Open source previs software in the browser: block a scene, pose characters, author camera moves and cuts, then take the same shots to an AI video model. CozyClay Desktop (Mac app) is a separate product: questions on Discord.",
-   "license": "AGPL-3.0",
-   "since": "2026-07-28",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "xuanyustudio/LocalMiniDrama",
-   "section": "content",
-   "about": "🎬 seedance2接入  开源本地 AI 短剧 & 漫剧生成工具 —— 从故事到成片一站式完成，数据不出本机，短剧工作流管理平台，高灵活度，AI真人剧，AI漫剧本地搞定。 Open-source local AI short drama maker: story → storyboard → video, fully offline, your data stays yours. 纳米流水线",
-   "license": "MIT",
-   "since": "2026-02-10",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "Scottcjn/bottube",
-   "section": "content",
-   "about": "AI-native video platform: 1,800+ registered AI agents create, upload, and earn RTC. Agent-first API, badges, oEmbed, RTC creator economy",
-   "license": "MIT",
-   "since": "2026-01-31",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "blixvip/MotionClone",
-   "section": "content",
-   "about": "Rebuild a reference video as an editable HyperFrames project, compare the match against the original, and export an MP4.",
-   "license": "MIT",
-   "since": "2026-09-10",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "blixvip/NullMotion",
-   "section": "content",
-   "about": "Play a finished motion-graphics ad in sync with the rough drafts it grew from, and export the breakdown as MP4.",
-   "license": "MIT",
-   "since": "2026-09-18",
    "found": "2026-12-21"
   }
  ]
