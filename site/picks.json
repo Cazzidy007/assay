@@ -1090,5 +1090,51 @@
   "updated": "2026-09-08",
   "people": 29,
   "added": "2026-12-21"
+ },
+ {
+  "id": "anca",
+  "name": "aNCA",
+  "section": "business",
+  "shelf": "Pharma",
+  "verdict": "watch",
+  "what": "A point-and-click app for standard PK analysis: AUC, Cmax and half-life from concentration data, with CDISC tables and an R script to rerun it.",
+  "proof": "tested",
+  "why": "Passed every check. It matched our hand-worked AUC and half-life exactly. This week's three pass slots are used, so it waits for next week.",
+  "repo": "pharmaverse/aNCA",
+  "url": "https://github.com/pharmaverse/aNCA",
+  "since": "2024",
+  "updated": "2026-11-29",
+  "people": 40,
+  "added": "2026-12-23"
+ },
+ {
+  "id": "ignidash",
+  "name": "Ignidash",
+  "section": "general",
+  "shelf": "Money",
+  "verdict": "watch",
+  "what": "A retirement planner that runs many market scenarios and estimates US taxes to show how likely your savings are to last.",
+  "why": "Carefully built, with named data sources and 2026 tax tables. But it is one person's beta, and the easy version keeps your finances on his servers.",
+  "repo": "schelskedevco/ignidash",
+  "url": "https://github.com/schelskedevco/ignidash",
+  "since": "2025",
+  "updated": "2026-11-25",
+  "people": 3,
+  "added": "2026-12-23"
+ },
+ {
+  "id": "upscayl",
+  "name": "Upscayl",
+  "section": "content",
+  "shelf": "Images",
+  "verdict": "watch",
+  "what": "A free desktop app that enlarges and sharpens small or blurry images with AI, on your own computer.",
+  "why": "Well known and free, but it needs a graphics card and its public code has not changed since March. New work is going into a paid cloud add-on.",
+  "repo": "upscayl/upscayl",
+  "url": "https://github.com/upscayl/upscayl",
+  "since": "2022",
+  "updated": "2026-03-27",
+  "people": 52,
+  "added": "2026-12-23"
  }
 ]

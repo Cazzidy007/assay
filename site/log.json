@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-23",
+  "note": "Looked at aNCA for pharma, Ignidash for money and Upscayl for images. aNCA was tested and passed, but waits for next week's slot. All three are on watch.",
+  "ids": [
+   "anca",
+   "ignidash",
+   "upscayl"
+  ]
+ },
+ {
   "date": "2026-12-22",
   "note": "Looked at three tools for thin shelves: Rembg for images, Beancount for accounting and Piper for voice. All three were tested and passed.",
   "ids": [

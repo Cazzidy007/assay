@@ -3,7 +3,10 @@
   "danielgatis/rembg",
   "beancount/beancount",
   "beancount/fava",
-  "OHF-Voice/piper1-gpl"
+  "OHF-Voice/piper1-gpl",
+  "pharmaverse/aNCA",
+  "schelskedevco/ignidash",
+  "upscayl/upscayl"
  ],
  "waiting": [
   {
@@ -663,14 +666,6 @@
    "found": "2026-12-21"
   },
   {
-   "repo": "schelskedevco/ignidash",
-   "section": "business",
-   "about": "An open-source, AI-powered alternative to ProjectionLab for planning your long-term personal finances.",
-   "license": "AGPL-3.0",
-   "since": "2025-07-04",
-   "found": "2026-12-21"
-  },
-  {
    "repo": "igerber/diff-diff",
    "section": "business",
    "about": "Difference-in-Differences causal inference in Python. Callaway-Sant'Anna, Synthetic DiD, Honest DiD, event studies. sklearn-like API, validated against R.",
@@ -892,14 +887,6 @@
    "about": "An R package is designed to perform all noncompartmental analysis (NCA) calculations for pharmacokinetic (PK) data.",
    "license": "AGPL-3.0",
    "since": "2014-12-31",
-   "found": "2026-12-21"
-  },
-  {
-   "repo": "pharmaverse/aNCA",
-   "section": "pharma",
-   "about": "Shiny App to perform NCA on (pre-)clinical data",
-   "license": "Apache-2.0",
-   "since": "2024-08-29",
    "found": "2026-12-21"
   },
   {
