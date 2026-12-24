@@ -319,11 +319,11 @@
   "proof": "read",
   "proofNote": "Read its rules, privacy notice and disclaimer. We did not run it.",
   "effort": "hard",
-  "repo": "santifer/career-ops",
-  "url": "https://github.com/santifer/career-ops",
+  "repo": "career-ops-hq/career-ops",
+  "url": "https://github.com/career-ops-hq/career-ops",
   "since": "2026",
-  "updated": "2026-12-21",
-  "people": 820,
+  "updated": "2026-12-24",
+  "people": 830,
   "added": "2026-12-21",
   "jobs": [
    "Find a job"
@@ -1136,5 +1136,35 @@
   "updated": "2026-03-27",
   "people": 52,
   "added": "2026-12-23"
+ },
+ {
+  "id": "aihawk",
+  "name": "AIHawk",
+  "section": "general",
+  "shelf": "Career",
+  "verdict": "reject",
+  "what": "A bot that searches job postings, then fills in and sends applications for you on company forms.",
+  "why": "Built to send applications in bulk. It reports usage to its maker, cannot be told to stop, and keeps that out of its README. The page carries a paid proxy ad.",
+  "repo": "feder-cr/Jobs_Applier_AI_Agent",
+  "url": "https://github.com/feder-cr/Jobs_Applier_AI_Agent",
+  "since": "2026",
+  "updated": "2026-12-22",
+  "people": 2,
+  "added": "2026-12-24"
+ },
+ {
+  "id": "pm-skills",
+  "name": "PM Skills",
+  "section": "business",
+  "shelf": "Strategy",
+  "verdict": "reject",
+  "what": "A library of 1,876 one-file skills for work and life, from product briefs to lease reviews.",
+  "why": "Mostly one person's output, too big for anyone to vouch for. The one we read in full was careful, but a template Claude writes unaided. Opens with a paid ad.",
+  "repo": "mohitagw15856/pm-claude-skills",
+  "url": "https://github.com/mohitagw15856/pm-claude-skills",
+  "since": "2026",
+  "updated": "2026-12-24",
+  "people": 24,
+  "added": "2026-12-24"
  }
 ]

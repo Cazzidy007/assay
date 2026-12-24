@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-24",
+  "note": "Looked at AIHawk for careers and PM Skills for business. Both were rejected. Career-ops moved to a new home on GitHub, and its link now points there.",
+  "ids": [
+   "aihawk",
+   "pm-skills",
+   "career-ops"
+  ]
+ },
+ {
   "date": "2026-12-23",
   "note": "Looked at aNCA for pharma, Ignidash for money and Upscayl for images. aNCA was tested and passed, but waits for next week's slot. All three are on watch.",
   "ids": [

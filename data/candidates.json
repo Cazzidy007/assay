@@ -6,7 +6,10 @@
   "OHF-Voice/piper1-gpl",
   "pharmaverse/aNCA",
   "schelskedevco/ignidash",
-  "upscayl/upscayl"
+  "upscayl/upscayl",
+  "career-ops-hq/career-ops",
+  "feder-cr/Jobs_Applier_AI_Agent",
+  "mohitagw15856/pm-claude-skills"
  ],
  "waiting": [
   {
@@ -122,14 +125,6 @@
    "found": "2026-12-23"
   },
   {
-   "repo": "mohitagw15856/pm-claude-skills",
-   "section": "general",
-   "about": "1,868 professional Agent Skills for Claude, Claude Duet, ChatGPT, Gemini, Cursor & Codex: PRDs, postmortems, leases, medical bills, payroll checks, morning briefs. 21 skills built for always-on agents like Claude Duet. Plain markdown, MIT, ",
-   "license": "MIT",
-   "since": "2026-01-29",
-   "found": "2026-12-23"
-  },
-  {
    "repo": "majiayu000/spellbook",
    "section": "general",
    "about": "Cross-runtime skills for Claude Code, Codex, and multi-agent workflows.",
@@ -194,14 +189,6 @@
    "found": "2026-12-23"
   },
   {
-   "repo": "career-ops-hq/career-ops",
-   "section": "general",
-   "about": "Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps inte",
-   "license": "MIT",
-   "since": "2026-04-04",
-   "found": "2026-12-23"
-  },
-  {
    "repo": "magicapple123/ResumeForge",
    "section": "general",
    "about": "简历通ResumeForge: a professional resume editor with a local AI workbench — fine-grained layout and typography control, a fact ledger that blocks fabrication, multi-format export, plus job tracking, mock interviews, an application desk and job",
@@ -231,14 +218,6 @@
    "about": "Job application tracker and AI-powered job search assistant. Helps job seekers manage their search journey with AI resume review, job matching, task logging, and application analytics, all while keeping your data private.",
    "license": "MIT",
    "since": "2024-05-21",
-   "found": "2026-12-23"
-  },
-  {
-   "repo": "feder-cr/Jobs_Applier_AI_Agent",
-   "section": "general",
-   "about": "AIHawk: AI job application bot, automated job search, job hunting, auto-apply to resume-matching jobs while you sleep.",
-   "license": "MIT",
-   "since": "2024-08-04",
    "found": "2026-12-23"
   },
   {
