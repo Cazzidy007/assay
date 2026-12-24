@@ -1,11 +1,11 @@
 {
- "checked": "2026-12-23",
+ "checked": "2026-12-24",
  "repos": {
   "ArcReel/ArcReel": {
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "Comfy-Org/ComfyUI": {
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "DogInfantry/claude-skill-management-consultant-B1": {
    "updated": "2026-09-21"
@@ -44,7 +44,7 @@
    "updated": "2026-12-21"
   },
   "Stirling-Tools/Stirling-PDF": {
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "Vincentwei1021/video-shotcraft": {
    "updated": "2026-12-23"
@@ -74,10 +74,13 @@
    "updated": "2025-06-16"
   },
   "beancount/beancount": {
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "blader/humanizer": {
    "updated": "2026-12-19"
+  },
+  "career-ops-hq/career-ops": {
+   "updated": "2026-12-24"
   },
   "coreyhaines31/marketingskills": {
    "updated": "2026-12-22"
@@ -100,8 +103,11 @@
   "facebookexperimental/Robyn": {
    "updated": "2024-11-21"
   },
+  "feder-cr/Jobs_Applier_AI_Agent": {
+   "updated": "2026-12-22"
+  },
   "genomoncology/biomcp": {
-   "updated": "2026-12-21"
+   "updated": "2026-12-23"
   },
   "github/spec-kit": {
    "updated": "2026-12-22"
@@ -125,10 +131,10 @@
    "updated": "2025-08-06"
   },
   "heygen-com/hyperframes": {
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "karakeep-app/karakeep": {
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "lfnovo/open-notebook": {
    "updated": "2026-12-22"
@@ -141,6 +147,9 @@
   },
   "microsoft/markitdown": {
    "updated": "2026-12-14"
+  },
+  "mohitagw15856/pm-claude-skills": {
+   "updated": "2026-12-24"
   },
   "mvanhorn/last30days-skill": {
    "updated": "2026-12-21"
@@ -158,16 +167,13 @@
    "updated": "2026-11-08"
   },
   "pymc-labs/pymc-marketing": {
-   "updated": "2026-12-23"
+   "updated": "2026-12-24"
   },
   "remotion-dev/skills": {
    "updated": "2026-12-21"
   },
   "rendercv/rendercv": {
    "updated": "2026-12-14"
-  },
-  "santifer/career-ops": {
-   "updated": "2026-12-23"
   },
   "schelskedevco/ignidash": {
    "updated": "2026-12-02"
@@ -176,13 +182,13 @@
    "updated": "2026-10-07"
   },
   "srbhr/Resume-Matcher": {
-   "updated": "2026-12-22"
+   "updated": "2026-12-24"
   },
   "upscayl/upscayl": {
    "updated": "2026-03-27"
   },
   "wondelai/skills": {
-   "updated": "2026-12-19"
+   "updated": "2026-12-24"
   }
  }
 }
