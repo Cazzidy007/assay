@@ -1166,5 +1166,51 @@
   "updated": "2026-12-24",
   "people": 24,
   "added": "2026-12-24"
+ },
+ {
+  "id": "financepy",
+  "name": "FinancePy",
+  "section": "business",
+  "shelf": "Finance",
+  "verdict": "watch",
+  "what": "A Python library that prices bonds, options, swaps and credit products, with day counts and yield curves handled for you.",
+  "proof": "tested",
+  "why": "Tested: an option price and a bond yield matched our hand math to the cent. But it is built for derivatives work, and the business shelf is full.",
+  "repo": "FinancePy-Org/FinancePy",
+  "url": "https://github.com/FinancePy-Org/FinancePy",
+  "since": "2019",
+  "updated": "2026-12-23",
+  "people": 103,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "excel-mcp",
+  "name": "Excel MCP Server",
+  "section": "general",
+  "shelf": "Documents",
+  "verdict": "watch",
+  "what": "Lets Claude open and edit real Excel files, with formulas, charts, PivotTables and goal seek, without Excel installed.",
+  "why": "Read, not run: the guide and a scan of the code. Careful about safety and sends nothing out. Mostly one person's work, and it needs setup. Test it first.",
+  "repo": "haris-musa/excel-mcp-server",
+  "url": "https://github.com/haris-musa/excel-mcp-server",
+  "since": "2025",
+  "updated": "2026-12-22",
+  "people": 25,
+  "added": "2026-12-25"
+ },
+ {
+  "id": "openreader",
+  "name": "OpenReader",
+  "section": "content",
+  "shelf": "Voice",
+  "verdict": "watch",
+  "what": "Reads PDFs, Word files and ebooks aloud, highlighting each word as it goes, and can save them as audiobooks.",
+  "why": "Read, not run. A free desktop app with local voices and tracking switched off. Almost all one person's work, and not yet tested here.",
+  "repo": "richardr1126/openreader",
+  "url": "https://github.com/richardr1126/openreader",
+  "since": "2025",
+  "updated": "2026-12-24",
+  "people": 11,
+  "added": "2026-12-25"
  }
 ]

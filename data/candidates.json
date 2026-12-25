@@ -9,17 +9,12 @@
   "upscayl/upscayl",
   "career-ops-hq/career-ops",
   "feder-cr/Jobs_Applier_AI_Agent",
-  "mohitagw15856/pm-claude-skills"
+  "mohitagw15856/pm-claude-skills",
+  "FinancePy-Org/FinancePy",
+  "haris-musa/excel-mcp-server",
+  "richardr1126/openreader"
  ],
  "waiting": [
-  {
-   "repo": "FinancePy-Org/FinancePy",
-   "section": "business",
-   "about": "A Python Finance Library that focuses on the pricing and risk-management of Financial Derivatives, including fixed-income, equity, FX and credit derivatives. ",
-   "license": "GPL-3.0",
-   "since": "2019-10-27",
-   "found": "2026-12-24"
-  },
   {
    "repo": "igerber/diff-diff",
    "section": "business",
@@ -218,14 +213,6 @@
    "about": "Unofficial API for Yahoo Finance with CLI, MCP and Agent Skill",
    "license": "MIT",
    "since": "2021-01-23",
-   "found": "2026-12-24"
-  },
-  {
-   "repo": "haris-musa/excel-mcp-server",
-   "section": "business",
-   "about": "Excel MCP server: let AI (Claude, Cursor, Codex) create and edit Excel files with charts, PivotTables, slicers and formulas. No Excel required.",
-   "license": "MIT",
-   "since": "2025-02-12",
    "found": "2026-12-24"
   },
   {
@@ -538,14 +525,6 @@
    "about": "Turn PDFs and EPUBs into audiobooks; subtitles or videos into dubbed videos (including translation), and more. For free. Pandrator uses local models, including voice-cloning (instant, RVC-enhanced, XTTS fine-tuning) and LLM processing. It a",
    "license": "MIT",
    "since": "2024-03-20",
-   "found": "2026-12-24"
-  },
-  {
-   "repo": "richardr1126/openreader",
-   "section": "content",
-   "about": "An open-source read-along document reader server with high-quality TTS options, synchronized highlighting, and audiobook export for EPUB, PDF, DOCX, TXT, and MD.",
-   "license": "MIT",
-   "since": "2025-01-18",
    "found": "2026-12-24"
   },
   {
