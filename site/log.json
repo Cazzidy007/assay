@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-26",
+  "note": "Looked at admiral for pharma, sherpa-onnx for voice and Marker for documents. sherpa-onnx was tested and worked. All three are on watch.",
+  "ids": [
+   "admiral",
+   "sherpa-onnx",
+   "marker"
+  ]
+ },
+ {
   "date": "2026-12-25",
   "note": "Looked at FinancePy for finance, Excel MCP Server for documents and OpenReader for voice. FinancePy was tested and was accurate. All three are on watch.",
   "ids": [

@@ -12,7 +12,10 @@
   "mohitagw15856/pm-claude-skills",
   "FinancePy-Org/FinancePy",
   "haris-musa/excel-mcp-server",
-  "richardr1126/openreader"
+  "richardr1126/openreader",
+  "pharmaverse/admiral",
+  "k2-fsa/sherpa-onnx",
+  "datalab-to/marker"
  ],
  "waiting": [
   {
@@ -352,14 +355,6 @@
    "found": "2026-12-25"
   },
   {
-   "repo": "datalab-to/marker",
-   "section": "general",
-   "about": "Convert PDF to markdown + JSON quickly with high accuracy",
-   "license": "Apache-2.0",
-   "since": "2023-10-30",
-   "found": "2026-12-25"
-  },
-  {
    "repo": "zelon88/HRConvert2",
    "section": "general",
    "about": "A self-hosted, resource aware file conversion server supporting 530+ formats in 26 languages.",
@@ -645,14 +640,6 @@
    "about": "Open-source AAC app for people with speech and language impairments. Supports symbols, text-to-speech in 40+ languages, offline use, and switch scanning. Available on web, Android, iOS, and Windows.",
    "license": "GPL-3.0",
    "since": "2017-02-10",
-   "found": "2026-12-25"
-  },
-  {
-   "repo": "k2-fsa/sherpa-onnx",
-   "section": "content",
-   "about": "Speech-to-text, text-to-speech, speaker diarization, speech enhancement, source separation, and VAD using next-gen Kaldi with onnxruntime without Internet connection. Support embedded systems, Android, iOS, HarmonyOS, Raspberry Pi, RISC-V, ",
-   "license": "Apache-2.0",
-   "since": "2022-09-01",
    "found": "2026-12-25"
   },
   {
@@ -965,14 +952,6 @@
    "about": "An R package is designed to perform all noncompartmental analysis (NCA) calculations for pharmacokinetic (PK) data.",
    "license": "AGPL-3.0",
    "since": "2014-12-31",
-   "found": "2026-12-24"
-  },
-  {
-   "repo": "pharmaverse/admiral",
-   "section": "pharma",
-   "about": "ADaM in R Asset Library",
-   "license": "Apache-2.0",
-   "since": "2021-03-18",
    "found": "2026-12-24"
   }
  ]

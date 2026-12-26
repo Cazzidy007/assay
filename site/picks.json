@@ -1212,5 +1212,53 @@
   "updated": "2026-12-24",
   "people": 11,
   "added": "2026-12-25"
+ },
+ {
+  "id": "admiral",
+  "name": "admiral",
+  "section": "business",
+  "shelf": "Pharma",
+  "verdict": "watch",
+  "what": "R building blocks for turning clinical trial data into the ADaM analysis datasets that regulators expect.",
+  "proof": "read",
+  "why": "Read, not run: the guide and its design. Made by Roche, GSK and others since 2021, and current. It is for trial programmers who write R, not a tool to drive yourself.",
+  "repo": "pharmaverse/admiral",
+  "url": "https://github.com/pharmaverse/admiral",
+  "since": "2021",
+  "updated": "2026-12-07",
+  "people": 162,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "sherpa-onnx",
+  "name": "sherpa-onnx",
+  "section": "content",
+  "shelf": "Voice",
+  "verdict": "watch",
+  "what": "Offline speech tools in one kit: text to speech, transcripts, speaker labels and more, on a laptop or phone.",
+  "proof": "tested",
+  "why": "Tested: a spoken sentence came back word for word. Well made and very active, but it is a kit for developers. Piper and faster-whisper do the same jobs more simply.",
+  "repo": "k2-fsa/sherpa-onnx",
+  "url": "https://github.com/k2-fsa/sherpa-onnx",
+  "since": "2022",
+  "updated": "2026-12-25",
+  "people": 353,
+  "added": "2026-12-26"
+ },
+ {
+  "id": "marker",
+  "name": "Marker",
+  "section": "general",
+  "shelf": "Documents",
+  "verdict": "watch",
+  "what": "Turns PDFs, scans and Office files into clean text, keeping tables, equations and reading order.",
+  "proof": "read",
+  "why": "Read, not run. Strong on hard PDFs, but its AI models are free only for personal use or firms under $5M, so not for work at a big company. MarkItDown covers simple files.",
+  "repo": "datalab-to/marker",
+  "url": "https://github.com/datalab-to/marker",
+  "since": "2023",
+  "updated": "2026-12-23",
+  "people": 41,
+  "added": "2026-12-26"
  }
 ]
