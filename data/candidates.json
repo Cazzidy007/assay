@@ -15,17 +15,12 @@
   "richardr1126/openreader",
   "pharmaverse/admiral",
   "k2-fsa/sherpa-onnx",
-  "datalab-to/marker"
+  "datalab-to/marker",
+  "pymc-labs/pymc-marketing",
+  "CiwPython/Ciw",
+  "scenario-labs/skills"
  ],
  "waiting": [
-  {
-   "repo": "scenario-labs/skills",
-   "section": "general",
-   "about": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZB",
-   "license": "MIT",
-   "since": "2026-08-12",
-   "found": "2026-12-26"
-  },
   {
    "repo": "tt-a1i/archify",
    "section": "general",

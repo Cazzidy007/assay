@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-27",
+  "note": "Rechecked PyMC-Marketing, which now works and waits for next week's slot, put Ciw for operations on watch and rejected Scenario Skills for images.",
+  "ids": [
+   "pymc-marketing",
+   "ciw",
+   "scenario-skills"
+  ]
+ },
+ {
   "date": "2026-12-26",
   "note": "Looked at admiral for pharma, sherpa-onnx for voice and Marker for documents. sherpa-onnx was tested and worked. All three are on watch.",
   "ids": [

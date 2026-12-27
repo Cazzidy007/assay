@@ -616,15 +616,15 @@
   "section": "business",
   "shelf": "Marketing",
   "verdict": "watch",
-  "what": "Works out which ad spend drove sales.",
+  "what": "Works out which ad spend drove sales, and how to split the next budget.",
   "proof": "tested",
-  "why": "A fresh install on 21 December would not start. We will retry after the next release.",
+  "why": "Tested again after a new release: it installed and recovered the ad carryover hidden in a sample dataset almost exactly. This week's pass slots are used, so it waits.",
   "repo": "pymc-labs/pymc-marketing",
   "url": "https://github.com/pymc-labs/pymc-marketing",
   "since": "2022",
-  "updated": "2026-12-21",
-  "people": 131,
-  "added": "2026-12-21"
+  "updated": "2026-12-24",
+  "people": 127,
+  "added": "2026-12-27"
  },
  {
   "id": "meridian",
@@ -1260,5 +1260,36 @@
   "updated": "2026-12-23",
   "people": 41,
   "added": "2026-12-26"
+ },
+ {
+  "id": "ciw",
+  "name": "Ciw",
+  "section": "business",
+  "shelf": "Operations",
+  "verdict": "watch",
+  "what": "Simulates queues, such as callers, patients or orders waiting for staff, so you can test a change before you make it.",
+  "proof": "tested",
+  "why": "Tested: a simple queue matched the textbook answer within 2%. Built by Cardiff University researchers since 2014, but its last update was December 2025.",
+  "repo": "CiwPython/Ciw",
+  "url": "https://github.com/CiwPython/Ciw",
+  "since": "2014",
+  "updated": "2025-12-05",
+  "people": 19,
+  "added": "2026-12-27"
+ },
+ {
+  "id": "scenario-skills",
+  "name": "Scenario Skills",
+  "section": "content",
+  "shelf": "Images",
+  "verdict": "reject",
+  "what": "Skills that let Claude make images, video and 3D through a paid creative service.",
+  "why": "Read, not run: the guide and several skills. Mostly a manual for a service that bills per image, and one skill puts a real person's face into fake stadium footage.",
+  "repo": "scenario-labs/skills",
+  "url": "https://github.com/scenario-labs/skills",
+  "since": "2026",
+  "updated": "2026-12-27",
+  "people": 19,
+  "added": "2026-12-27"
  }
 ]
