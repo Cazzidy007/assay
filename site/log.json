@@ -1,5 +1,15 @@
 [
  {
+  "date": "2026-12-28",
+  "note": "Passed aNCA for pharma and PyMC-Marketing for marketing, which waited for this week's slots, and Actual Budget for money. Strategy red team moved to watch to make room.",
+  "ids": [
+   "anca",
+   "pymc-marketing",
+   "actual-budget",
+   "strategy-red-team"
+  ]
+ },
+ {
   "date": "2026-12-27",
   "note": "Rechecked PyMC-Marketing, which now works and waits for next week's slot, put Ciw for operations on watch and rejected Scenario Skills for images.",
   "ids": [

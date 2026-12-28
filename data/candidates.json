@@ -18,7 +18,9 @@
   "datalab-to/marker",
   "pymc-labs/pymc-marketing",
   "CiwPython/Ciw",
-  "scenario-labs/skills"
+  "scenario-labs/skills",
+  "actualbudget/actual",
+  "phuryn/pm-skills"
  ],
  "waiting": [
   {

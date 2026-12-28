@@ -92,22 +92,15 @@
   "name": "Strategy red team",
   "section": "business",
   "shelf": "Strategy",
-  "verdict": "keep",
+  "verdict": "watch",
   "what": "Attacks the assumptions your plan depends on, and names the cheapest test for each.",
-  "use": "Run it on a business case the day before you present it.",
-  "catch": "Take this one skill. The pricing and market sizing skills beside it are generic.",
-  "proof": "read",
-  "proofNote": "Read it, along with two of its neighbors.",
-  "effort": "easy",
   "repo": "phuryn/pm-skills",
   "url": "https://github.com/phuryn/pm-skills/tree/HEAD/pm-execution/skills/strategy-red-team",
   "since": "2026",
   "updated": "2026-11-08",
   "people": 5,
   "added": "2026-12-21",
-  "jobs": [
-   "Stress-test a plan"
-  ]
+  "why": "A sound one-page prompt, but close to what Claude does when asked. Moved off a full shelf to make room for PyMC-Marketing. Grill me does this job too."
  },
  {
   "id": "negotiation",
@@ -615,16 +608,22 @@
   "name": "PyMC-Marketing",
   "section": "business",
   "shelf": "Marketing",
-  "verdict": "watch",
+  "verdict": "keep",
   "what": "Works out which ad spend drove sales, and how to split the next budget.",
   "proof": "tested",
-  "why": "Tested again after a new release: it installed and recovered the ad carryover hidden in a sample dataset almost exactly. This week's pass slots are used, so it waits.",
   "repo": "pymc-labs/pymc-marketing",
   "url": "https://github.com/pymc-labs/pymc-marketing",
   "since": "2022",
-  "updated": "2026-12-24",
-  "people": 127,
-  "added": "2026-12-27"
+  "updated": "2026-12-28",
+  "people": 128,
+  "added": "2026-12-28",
+  "use": "Work out how much each channel, like TV, search or social, really added to sales, then test how to split next year's budget.",
+  "catch": "Python, and it needs two or more years of weekly spend and sales. A run takes minutes. It ships a skill so Claude can drive it for you.",
+  "proofNote": "Tested Dec 27: on a sample dataset with a known answer, it recovered the hidden ad carryover almost exactly.",
+  "effort": "hard",
+  "jobs": [
+   "Run ads"
+  ]
  },
  {
   "id": "meridian",
@@ -766,15 +765,22 @@
   "name": "Actual Budget",
   "section": "general",
   "shelf": "Money",
-  "verdict": "watch",
-  "what": "Private envelope budgeting.",
-  "why": "Mature and active. Not yet tested here.",
+  "verdict": "keep",
+  "what": "A free budgeting app that keeps your money data on your own computer. Every dollar gets a job, and you see where it went.",
   "repo": "actualbudget/actual",
   "url": "https://github.com/actualbudget/actual",
   "since": "2019",
-  "updated": "2026-12-21",
-  "people": 870,
-  "added": "2026-12-21"
+  "updated": "2026-12-28",
+  "people": 880,
+  "added": "2026-12-28",
+  "use": "Run a household or side-business budget month by month. Import files from your bank, or move over from YNAB.",
+  "catch": "Envelope budgeting takes a few weeks to click. Automatic bank sync needs a server and, in the US, a small paid link service.",
+  "proof": "read",
+  "proofNote": "Read, not run: the guide, the import and sync code, and the desktop app. We found no tracking. Errors stay in a local log.",
+  "effort": "medium",
+  "jobs": [
+   "Manage money"
+  ]
  },
  {
   "id": "resume-matcher",
@@ -1096,16 +1102,22 @@
   "name": "aNCA",
   "section": "business",
   "shelf": "Pharma",
-  "verdict": "watch",
+  "verdict": "keep",
   "what": "A point-and-click app for standard PK analysis: AUC, Cmax and half-life from concentration data, with CDISC tables and an R script to rerun it.",
   "proof": "tested",
-  "why": "Passed every check. It matched our hand-worked AUC and half-life exactly. This week's three pass slots are used, so it waits for next week.",
   "repo": "pharmaverse/aNCA",
   "url": "https://github.com/pharmaverse/aNCA",
   "since": "2024",
   "updated": "2026-11-29",
-  "people": 40,
-  "added": "2026-12-23"
+  "people": 41,
+  "added": "2026-12-28",
+  "use": "Get AUC, Cmax and half-life from trial or animal PK data by pointing and clicking, then hand over CDISC tables and a script that reruns it.",
+  "catch": "You need R installed to start it. It covers standard NCA only, not modeling. Check its half-life picks by eye.",
+  "proofNote": "Tested on Dec 23: on a small dataset we worked by hand, its AUC and half-life matched exactly. Funded by Roche and on CRAN.",
+  "effort": "medium",
+  "jobs": [
+   "Analyze PK data"
+  ]
  },
  {
   "id": "ignidash",
