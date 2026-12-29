@@ -2,7 +2,7 @@
  "checked": "2026-12-29",
  "repos": {
   "ArcReel/ArcReel": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   "CiwPython/Ciw": {
    "updated": "2025-12-05"
@@ -86,13 +86,16 @@
    "updated": "2026-12-28"
   },
   "career-ops-hq/career-ops": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
+  },
+  "coreyhaines31/makerskills": {
+   "updated": "2026-12-18"
   },
   "coreyhaines31/marketingskills": {
-   "updated": "2026-12-22"
+   "updated": "2026-12-29"
   },
   "cyanheads/clinicaltrialsgov-mcp-server": {
-   "updated": "2026-12-27"
+   "updated": "2026-12-29"
   },
   "danielgatis/rembg": {
    "updated": "2026-12-29"
@@ -122,19 +125,19 @@
    "updated": "2026-12-22"
   },
   "google/meridian": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   "google/or-tools": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   "hardikpandya/stop-slop": {
    "updated": "2026-03-17"
   },
   "haris-musa/excel-mcp-server": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   "harry0703/MoneyPrinterTurbo": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   "hesim-dev/hesim": {
    "updated": "2026-01-16"
@@ -146,9 +149,12 @@
    "updated": "2026-12-29"
   },
   "k2-fsa/sherpa-onnx": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   "karakeep-app/karakeep": {
+   "updated": "2026-12-29"
+  },
+  "lawvable/agent-skills": {
    "updated": "2026-12-28"
   },
   "lfnovo/open-notebook": {
@@ -163,11 +169,14 @@
   "microsoft/markitdown": {
    "updated": "2026-12-14"
   },
+  "mkiol/dsnote": {
+   "updated": "2026-12-28"
+  },
   "mohitagw15856/pm-claude-skills": {
    "updated": "2026-12-28"
   },
   "mvanhorn/last30days-skill": {
-   "updated": "2026-12-21"
+   "updated": "2026-12-29"
   },
   "nlmixr2/nlmixr2": {
    "updated": "2026-12-14"
@@ -197,7 +206,7 @@
    "updated": "2026-12-29"
   },
   "scenario-labs/skills": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   "schelskedevco/ignidash": {
    "updated": "2026-12-02"
