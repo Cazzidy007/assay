@@ -20,7 +20,10 @@
   "CiwPython/Ciw",
   "scenario-labs/skills",
   "actualbudget/actual",
-  "phuryn/pm-skills"
+  "phuryn/pm-skills",
+  "coreyhaines31/makerskills",
+  "mkiol/dsnote",
+  "lawvable/agent-skills"
  ],
  "waiting": [
   {
@@ -181,14 +184,6 @@
    "about": "🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, document processing, and more. Community-driven, actively maintained.",
    "license": "MIT",
    "since": "2025-10-21",
-   "found": "2026-12-29"
-  },
-  {
-   "repo": "coreyhaines31/makerskills",
-   "section": "general",
-   "about": "AI agent skills for the personal operator's craft — decisions, research, second-brain, content rotation, scenario modeling, and meta-skills to author more. Works with Claude Code, Codex, Cursor.",
-   "license": "MIT",
-   "since": "2026-06-03",
    "found": "2026-12-29"
   },
   {
@@ -565,14 +560,6 @@
    "about": "AI speech toolkit for Apple Silicon — ASR, TTS, speech-to-speech, VAD, and diarization powered by MLX and CoreML",
    "license": "Apache-2.0",
    "since": "2026-02-04",
-   "found": "2026-12-29"
-  },
-  {
-   "repo": "mkiol/dsnote",
-   "section": "content",
-   "about": "Speech Note Linux app. Note taking, reading and translating with offline Speech to Text, Text to Speech and Machine translation.",
-   "license": "MPL-2.0",
-   "since": "2021-10-07",
    "found": "2026-12-29"
   },
   {

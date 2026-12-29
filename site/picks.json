@@ -1303,5 +1303,50 @@
   "updated": "2026-12-27",
   "people": 19,
   "added": "2026-12-27"
+ },
+ {
+  "id": "maker-skills",
+  "name": "Maker Skills",
+  "section": "general",
+  "shelf": "Thinking",
+  "verdict": "reject",
+  "what": "26 skills for solo founders: a decision coach, money scenarios, research, a second brain and more, from the maker of Marketing Skills.",
+  "why": "Read, not run: the guide and five skills. The decision coach is good, but the pack fits one founder's setup, and two skills want your X login cookies to pull posts.",
+  "repo": "coreyhaines31/makerskills",
+  "url": "https://github.com/coreyhaines31/makerskills",
+  "since": "2026",
+  "updated": "2026-12-17",
+  "people": 3,
+  "added": "2026-12-29"
+ },
+ {
+  "id": "speech-note",
+  "name": "Speech Note",
+  "section": "content",
+  "shelf": "Voice",
+  "verdict": "watch",
+  "what": "A desktop app that turns speech into notes, reads text aloud and translates, all offline with nothing sent out.",
+  "why": "Read, not run: the guide and how it downloads voice models. One careful maker since 2021, with 18 helpers. But it runs only on Linux, which rules out most laptops.",
+  "repo": "mkiol/dsnote",
+  "url": "https://github.com/mkiol/dsnote",
+  "since": "2021",
+  "updated": "2026-12-28",
+  "people": 18,
+  "added": "2026-12-29"
+ },
+ {
+  "id": "lawve-legal-skills",
+  "name": "Lawve Legal Skills",
+  "section": "business",
+  "shelf": "Negotiation",
+  "verdict": "reject",
+  "what": "345 skills for legal work, such as contract review and negotiation prep, gathered from many lawyers and synced from a website.",
+  "why": "Read, not run: the guide and two negotiation skills. A big pile by many hands that no one can vouch for as a whole, and its main license bans commercial use.",
+  "repo": "lawvable/agent-skills",
+  "url": "https://github.com/lawvable/agent-skills",
+  "since": "2025",
+  "updated": "2026-12-28",
+  "people": 2,
+  "added": "2026-12-29"
  }
 ]
