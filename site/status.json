@@ -1,20 +1,20 @@
 {
- "checked": "2026-12-29",
+ "checked": "2026-12-30",
  "repos": {
   "ArcReel/ArcReel": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "CiwPython/Ciw": {
    "updated": "2025-12-05"
   },
   "Comfy-Org/ComfyUI": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   "DogInfantry/claude-skill-management-consultant-B1": {
    "updated": "2026-12-28"
   },
   "FinancePy-Org/FinancePy": {
-   "updated": "2026-12-27"
+   "updated": "2026-12-29"
   },
   "JerBouma/FinanceToolkit": {
    "updated": "2026-12-28"
@@ -43,6 +43,9 @@
   "Paramchoudhary/ResumeSkills": {
    "updated": "2026-06-19"
   },
+  "PyVRP/PyVRP": {
+   "updated": "2026-12-29"
+  },
   "RConsortium/pharma-skills": {
    "updated": "2026-12-19"
   },
@@ -53,10 +56,10 @@
    "updated": "2026-12-28"
   },
   "Vincentwei1021/video-shotcraft": {
-   "updated": "2026-12-24"
+   "updated": "2026-12-29"
   },
   "WyattBlue/auto-editor": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-30"
   },
   "aapersh/strategy-skills-for-claude": {
    "updated": "2026-09-08"
@@ -65,7 +68,7 @@
    "updated": "2026-02-28"
   },
   "actualbudget/actual": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   "anthropics/financial-services": {
    "updated": "2026-11-30"
@@ -88,6 +91,9 @@
   "career-ops-hq/career-ops": {
    "updated": "2026-12-29"
   },
+  "cjpais/Handy": {
+   "updated": "2026-12-22"
+  },
   "coreyhaines31/makerskills": {
    "updated": "2026-12-18"
   },
@@ -98,7 +104,7 @@
    "updated": "2026-12-29"
   },
   "danielgatis/rembg": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "datalab-to/marker": {
    "updated": "2026-12-23"
@@ -107,7 +113,7 @@
    "updated": "2026-12-11"
   },
   "dgunning/edgartools": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-30"
   },
   "excalidraw/excalidraw": {
    "updated": "2026-12-27"
@@ -117,6 +123,9 @@
   },
   "feder-cr/Jobs_Applier_AI_Agent": {
    "updated": "2026-12-28"
+  },
+  "frappe/frappe-books": {
+   "updated": "2026-12-26"
   },
   "genomoncology/biomcp": {
    "updated": "2026-12-26"
@@ -128,16 +137,16 @@
    "updated": "2026-12-29"
   },
   "google/or-tools": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "hardikpandya/stop-slop": {
    "updated": "2026-03-17"
   },
   "haris-musa/excel-mcp-server": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "harry0703/MoneyPrinterTurbo": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "hesim-dev/hesim": {
    "updated": "2026-01-16"
@@ -146,19 +155,19 @@
    "updated": "2025-08-06"
   },
   "heygen-com/hyperframes": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "k2-fsa/sherpa-onnx": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "karakeep-app/karakeep": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "lawvable/agent-skills": {
    "updated": "2026-12-28"
   },
   "lfnovo/open-notebook": {
-   "updated": "2026-12-27"
+   "updated": "2026-12-29"
   },
   "marp-team/marp-cli": {
    "updated": "2026-09-08"
@@ -170,10 +179,10 @@
    "updated": "2026-12-14"
   },
   "mkiol/dsnote": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   "mohitagw15856/pm-claude-skills": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-29"
   },
   "mvanhorn/last30days-skill": {
    "updated": "2026-12-29"
@@ -194,7 +203,7 @@
    "updated": "2026-11-08"
   },
   "pymc-labs/pymc-marketing": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-30"
   },
   "remotion-dev/skills": {
    "updated": "2026-12-28"
@@ -203,7 +212,7 @@
    "updated": "2026-12-14"
   },
   "richardr1126/openreader": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "scenario-labs/skills": {
    "updated": "2026-12-29"
@@ -215,7 +224,7 @@
    "updated": "2026-10-07"
   },
   "srbhr/Resume-Matcher": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-30"
   },
   "upscayl/upscayl": {
    "updated": "2026-03-27"
