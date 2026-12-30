@@ -23,7 +23,11 @@
   "phuryn/pm-skills",
   "coreyhaines31/makerskills",
   "mkiol/dsnote",
-  "lawvable/agent-skills"
+  "lawvable/agent-skills",
+  "PyVRP/PyVRP",
+  "cjpais/Handy",
+  "frappe/frappe-books",
+  "frappe/books"
  ],
  "waiting": [
   {
@@ -680,14 +684,6 @@
    "about": "The leader in Customer Data Infrastructure",
    "license": "Apache-2.0",
    "since": "2012-03-01",
-   "found": "2026-12-29"
-  },
-  {
-   "repo": "PyVRP/PyVRP",
-   "section": "business",
-   "about": "Open-source, state-of-the-art vehicle routing problem solver in an easy-to-use Python package.",
-   "license": "MIT",
-   "since": "2022-11-14",
    "found": "2026-12-29"
   },
   {

@@ -1348,5 +1348,53 @@
   "updated": "2026-12-28",
   "people": 2,
   "added": "2026-12-29"
+ },
+ {
+  "id": "pyvrp",
+  "name": "PyVRP",
+  "section": "business",
+  "shelf": "Operations",
+  "verdict": "watch",
+  "what": "Plans delivery routes for a fleet of vans: which stops each van takes and in what order, within load limits and time windows.",
+  "proof": "tested",
+  "why": "Tested: on a 7-stop problem we solved by brute force, it found the same best routes. Made by researchers with a published paper. Needs Python, and OR-Tools covers this.",
+  "repo": "PyVRP/PyVRP",
+  "url": "https://github.com/PyVRP/PyVRP",
+  "since": "2022",
+  "updated": "2026-12-29",
+  "people": 10,
+  "added": "2026-12-30"
+ },
+ {
+  "id": "handy",
+  "name": "Handy",
+  "section": "content",
+  "shelf": "Voice",
+  "verdict": "watch",
+  "what": "Press a key, speak, and your words are typed into any app. Works offline on Mac, Windows and Linux.",
+  "proof": "read",
+  "why": "Read, not run: the guide and how it handles audio and models. No tracking found, and sending text to an AI is off unless you turn it on. Waits for next week's pass slot.",
+  "repo": "cjpais/Handy",
+  "url": "https://github.com/cjpais/Handy",
+  "since": "2025",
+  "updated": "2026-12-21",
+  "people": 199,
+  "added": "2026-12-30"
+ },
+ {
+  "id": "frappe-books",
+  "name": "Frappe Books",
+  "section": "business",
+  "shelf": "Accounting",
+  "verdict": "watch",
+  "what": "Bookkeeping for a small business: invoices, ledger, profit and loss, balance sheet and stock.",
+  "proof": "read",
+  "why": "Read, not run. A known maker, but the desktop app was retired in October and the new version needs your own server. Worth a recheck if a simple app returns.",
+  "repo": "frappe/frappe-books",
+  "url": "https://github.com/frappe/frappe-books",
+  "since": "2026",
+  "updated": "2026-12-26",
+  "people": 4,
+  "added": "2026-12-30"
  }
 ]

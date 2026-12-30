@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-30",
+  "note": "Looked at PyVRP for operations, Handy for voice and Frappe Books for accounting. PyVRP was tested and worked. All three are on watch.",
+  "ids": [
+   "pyvrp",
+   "handy",
+   "frappe-books"
+  ]
+ },
+ {
   "date": "2026-12-29",
   "note": "Looked at Maker Skills for thinking, Speech Note for voice and a legal skills collection for negotiation. Speech Note is on watch, the other two were rejected.",
   "ids": [
