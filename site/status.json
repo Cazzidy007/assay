@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-30",
+ "checked": "2026-12-31",
  "repos": {
   "ArcReel/ArcReel": {
    "updated": "2026-12-30"
@@ -8,13 +8,13 @@
    "updated": "2025-12-05"
   },
   "Comfy-Org/ComfyUI": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "DogInfantry/claude-skill-management-consultant-B1": {
    "updated": "2026-12-28"
   },
   "FinancePy-Org/FinancePy": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "JerBouma/FinanceToolkit": {
    "updated": "2026-12-28"
@@ -68,7 +68,7 @@
    "updated": "2026-02-28"
   },
   "actualbudget/actual": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "anthropics/financial-services": {
    "updated": "2026-11-30"
@@ -86,10 +86,10 @@
    "updated": "2026-12-25"
   },
   "blader/humanizer": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-30"
   },
   "career-ops-hq/career-ops": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "cjpais/Handy": {
    "updated": "2026-12-22"
@@ -128,13 +128,13 @@
    "updated": "2026-12-26"
   },
   "genomoncology/biomcp": {
-   "updated": "2026-12-26"
+   "updated": "2026-12-30"
   },
   "github/spec-kit": {
    "updated": "2026-12-22"
   },
   "google/meridian": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "google/or-tools": {
    "updated": "2026-12-30"
@@ -158,7 +158,7 @@
    "updated": "2026-12-30"
   },
   "k2-fsa/sherpa-onnx": {
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   "karakeep-app/karakeep": {
    "updated": "2026-12-30"
@@ -170,7 +170,7 @@
    "updated": "2026-12-29"
   },
   "marp-team/marp-cli": {
-   "updated": "2026-09-08"
+   "updated": "2026-12-31"
   },
   "mattpocock/skills": {
    "updated": "2026-12-28"
@@ -185,7 +185,7 @@
    "updated": "2026-12-29"
   },
   "mvanhorn/last30days-skill": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "nlmixr2/nlmixr2": {
    "updated": "2026-12-14"
@@ -206,7 +206,7 @@
    "updated": "2026-12-30"
   },
   "remotion-dev/skills": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-30"
   },
   "rendercv/rendercv": {
    "updated": "2026-12-14"
@@ -215,7 +215,7 @@
    "updated": "2026-12-30"
   },
   "scenario-labs/skills": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-30"
   },
   "schelskedevco/ignidash": {
    "updated": "2026-12-02"
@@ -230,7 +230,7 @@
    "updated": "2026-03-27"
   },
   "wondelai/skills": {
-   "updated": "2026-12-25"
+   "updated": "2026-12-30"
   }
  }
 }
