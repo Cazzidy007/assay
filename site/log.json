@@ -1,5 +1,14 @@
 [
  {
+  "date": "2026-12-31",
+  "note": "Looked at PKNCA for pharma, MLX-Audio for voice and diff-diff for marketing. All three are on watch.",
+  "ids": [
+   "pknca",
+   "mlx-audio",
+   "diff-diff"
+  ]
+ },
+ {
   "date": "2026-12-30",
   "note": "Looked at PyVRP for operations, Handy for voice and Frappe Books for accounting. PyVRP was tested and worked. All three are on watch.",
   "ids": [

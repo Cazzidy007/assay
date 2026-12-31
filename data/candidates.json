@@ -27,17 +27,12 @@
   "PyVRP/PyVRP",
   "cjpais/Handy",
   "frappe/frappe-books",
-  "frappe/books"
+  "frappe/books",
+  "humanpred/pknca",
+  "Neywa-Labs/mlx-audio",
+  "igerber/diff-diff"
  ],
  "waiting": [
-  {
-   "repo": "igerber/diff-diff",
-   "section": "business",
-   "about": "Difference-in-Differences causal inference in Python. Callaway-Sant'Anna, Synthetic DiD, Honest DiD, event studies. sklearn-like API, validated against R.",
-   "license": "MIT",
-   "since": "2026-01-01",
-   "found": "2026-12-31"
-  },
   {
    "repo": "DjangoCRM/django-crm",
    "section": "business",
@@ -236,14 +231,6 @@
    "about": "Dose journal for iPhone, Apple Watch, Android and Mac, with pharmacokinetic timelines, interaction warnings and an offline substance library",
    "license": "GPL-3.0",
    "since": "2026-05-21",
-   "found": "2026-12-31"
-  },
-  {
-   "repo": "humanpred/pknca",
-   "section": "pharma",
-   "about": "An R package is designed to perform all noncompartmental analysis (NCA) calculations for pharmacokinetic (PK) data.",
-   "license": "AGPL-3.0",
-   "since": "2014-12-31",
    "found": "2026-12-31"
   },
   {
@@ -524,14 +511,6 @@
    "about": "Vocello: a private voice studio for Apple Silicon. Write a script, pick or describe a voice, and generate speech locally on your Mac and iPhone. Native Swift and MLX, no Python, no cloud. Mac app, command line, and iPhone app on the App Sto",
    "license": "MIT",
    "since": "2026-02-21",
-   "found": "2026-12-31"
-  },
-  {
-   "repo": "Neywa-Labs/mlx-audio",
-   "section": "content",
-   "about": "A text-to-speech (TTS), speech-to-text (STT) and speech-to-speech (STS) library built on Apple's MLX framework, providing efficient speech analysis on Apple Silicon.",
-   "license": "MIT",
-   "since": "2024-11-27",
    "found": "2026-12-31"
   },
   {

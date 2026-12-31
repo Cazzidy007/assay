@@ -1396,5 +1396,53 @@
   "updated": "2026-12-26",
   "people": 4,
   "added": "2026-12-30"
+ },
+ {
+  "id": "pknca",
+  "name": "PKNCA",
+  "section": "business",
+  "shelf": "Pharma",
+  "verdict": "watch",
+  "what": "Works out standard drug exposure numbers from blood levels over time: AUC, Cmax, half-life and more, in the R language.",
+  "proof": "read",
+  "why": "Read, not run: guide, change notes and a scan of all its code. Made by Human Predictions with a 2015 paper. aNCA already passes and runs on it with clicks.",
+  "repo": "humanpred/pknca",
+  "url": "https://github.com/humanpred/pknca",
+  "since": "2014",
+  "updated": "2026-12-30",
+  "people": 20,
+  "added": "2026-12-31"
+ },
+ {
+  "id": "mlx-audio",
+  "name": "MLX-Audio",
+  "section": "content",
+  "shelf": "Voice",
+  "verdict": "watch",
+  "what": "Runs speech models on a Mac: turns text into speech, speech into text, and more, all on your own machine.",
+  "proof": "read",
+  "why": "Read, not run: the guide and a scan for tracking, none found. Known makers, 220 helpers. Needs a Mac with an Apple chip and typed commands. Piper covers reading aloud.",
+  "repo": "Neywa-Labs/mlx-audio",
+  "url": "https://github.com/Neywa-Labs/mlx-audio",
+  "since": "2024",
+  "updated": "2026-12-30",
+  "people": 220,
+  "added": "2026-12-31"
+ },
+ {
+  "id": "diff-diff",
+  "name": "diff-diff",
+  "section": "business",
+  "shelf": "Marketing",
+  "verdict": "watch",
+  "what": "Measures whether a campaign or change caused a lift, by comparing places that got it with places that did not, before and after.",
+  "proof": "read",
+  "why": "Read, not run: the guide, paper draft and a scan of its code. Mostly one independent author, one year old. Says it matches R results, which we did not check.",
+  "repo": "igerber/diff-diff",
+  "url": "https://github.com/igerber/diff-diff",
+  "since": "2026",
+  "updated": "2026-12-30",
+  "people": 45,
+  "added": "2026-12-31"
  }
 ]
