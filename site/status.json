@@ -2,13 +2,13 @@
  "checked": "2026-12-31",
  "repos": {
   "ArcReel/ArcReel": {
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   "CiwPython/Ciw": {
    "updated": "2025-12-05"
   },
   "Comfy-Org/ComfyUI": {
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   "DogInfantry/claude-skill-management-consultant-B1": {
    "updated": "2026-12-28"
@@ -24,6 +24,9 @@
   },
   "LarrySnyder/stockpyl": {
    "updated": "2026-06-10"
+  },
+  "Neywa-Labs/mlx-audio": {
+   "updated": "2026-12-31"
   },
   "Nixtla/statsforecast": {
    "updated": "2026-12-28"
@@ -59,7 +62,7 @@
    "updated": "2026-12-29"
   },
   "WyattBlue/auto-editor": {
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   "aapersh/strategy-skills-for-claude": {
    "updated": "2026-09-08"
@@ -104,7 +107,7 @@
    "updated": "2026-12-29"
   },
   "danielgatis/rembg": {
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   "datalab-to/marker": {
    "updated": "2026-12-23"
@@ -137,7 +140,7 @@
    "updated": "2026-12-30"
   },
   "google/or-tools": {
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   "hardikpandya/stop-slop": {
    "updated": "2026-03-17"
@@ -155,6 +158,12 @@
    "updated": "2025-08-06"
   },
   "heygen-com/hyperframes": {
+   "updated": "2026-12-31"
+  },
+  "humanpred/pknca": {
+   "updated": "2026-12-30"
+  },
+  "igerber/diff-diff": {
    "updated": "2026-12-30"
   },
   "k2-fsa/sherpa-onnx": {

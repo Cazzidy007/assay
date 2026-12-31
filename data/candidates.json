@@ -706,268 +706,292 @@
    "found": "2026-12-31"
   },
   {
-   "repo": "Spytrend/spytrend-mcp",
+   "repo": "brycewang-stanford/Awesome-Journal-Skills",
    "section": "business",
-   "about": "Official Spytrend MCP server connection metadata, documentation, examples, and AI workflows for Meta and TikTok advertising analytics.",
+   "about": "Submission skills for 740 journals and conferences (AER, QJE, Nature, Cell, NeurIPS, 管理世界, 经济研究), for Claude Code and other AI agents: topic fit, identification, writing, submission, referee responses. ｜ 740 本期刊与会议的投稿 Skill：选题、识别、写作、投稿到回复审稿",
    "license": "MIT",
-   "since": "2026-09-01",
-   "found": "2026-12-30"
+   "since": "2026-05-25",
+   "found": "2026-12-31"
   },
   {
-   "repo": "doorlessai/stickman-video-director",
+   "repo": "WenyuChiou/awesome-agentic-ai-zh",
    "section": "general",
-   "about": "AI Agent Skill (Claude Code, Codex & more): Turn any script into animated stickman videos for faceless YouTube, Shorts & TikTok. 20+ styles with voiceover, captions & SFX. Free & open-source (MIT).",
+   "about": "A trilingual (繁中 / English / 简中) learning roadmap for agentic AI: from LLM basics to multi-agent systems, with 240+ curated resources and hands-on examples. 中文 AI agent 學習地圖。",
    "license": "MIT",
-   "since": "2026-08-03",
-   "found": "2026-12-30"
+   "since": "2026-05-04",
+   "found": "2026-12-31"
   },
   {
-   "repo": "zenstory-ai/drama-skills",
+   "repo": "thedotmack/claude-mem",
    "section": "general",
-   "about": "AI 短剧与漫剧制作 Agent 技能包：小说改剧本、视觉设定、分镜、生图/生视频提示词与剪辑成片，适配 Claude Code / Codex 等 ｜ Agent skills for AI short dramas & motion comics",
-   "license": "MIT",
-   "since": "2026-07-16",
-   "found": "2026-12-30"
-  },
-  {
-   "repo": "reticlehq/reticle",
-   "section": "general",
-   "about": "Proof for what your AI agent does. Reticle drives the real app, in the browser or on the desktop, and returns pass, fail or cannot tell, with the evidence.",
+   "about": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context back into future sessions. Works with Claude Code, OpenClaw, Codex, Gemini, Herme",
    "license": "Apache-2.0",
-   "since": "2026-06-11",
-   "found": "2026-12-30"
+   "since": "2025-08-31",
+   "found": "2026-12-31"
   },
   {
-   "repo": "zenbu-labs/terminal-browser",
+   "repo": "tt-a1i/archify",
    "section": "general",
-   "about": "A real browser inside your terminal",
-   "license": "MIT",
-   "since": "2026-07-06",
-   "found": "2026-12-30"
-  },
-  {
-   "repo": "oil-oil/oil-ui",
-   "section": "general",
-   "about": "UI design skill for Claude Code, Codex and other AI agents: explore distinct directions, compare them side by side, refine against real screenshots. 给 AI Agent 用的 UI 设计 Skill。",
-   "license": "MIT",
-   "since": "2026-09-30",
-   "found": "2026-12-30"
-  },
-  {
-   "repo": "Kaelio/ktx",
-   "section": "general",
-   "about": "ktx is an executable context layer for data and analytics agents 🐙 Allow Claude Code, Codex, or other AI agents to query analytical databases accurately and with full context of your company",
+   "about": "Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.",
    "license": "Apache-2.0",
-   "since": "2026-05-10",
-   "found": "2026-12-30"
+   "since": "2026-04-15",
+   "found": "2026-12-31"
   },
   {
-   "repo": "Jeffallan/claude-skills",
+   "repo": "paperclipai/paperclip",
    "section": "general",
-   "about": "71 Specialized Skills for Full-Stack Developers. Transform Claude Code into your expert pair programmer.",
+   "about": "The open-source app everyone uses to manage agents at work",
    "license": "MIT",
-   "since": "2025-10-20",
-   "found": "2026-12-30"
+   "since": "2026-03-02",
+   "found": "2026-12-31"
   },
   {
-   "repo": "seo-skills/seo-audit-skill",
+   "repo": "Bhanunamikaze/Agentic-SEO-Skill",
    "section": "general",
-   "about": "A comprehensive SEO audit command-line tool with 332 audit rules across 20 categories. Analyze any website for SEO best practices, Core Web Vitals, security headers, structured data, accessibility, and more.",
+   "about": "An LLM-first SEO analysis skill for Antigravity, Codex, Claude with 16 specialized sub-skills, 10 specialist agents, and 88 optional utility scripts used as evidence collectors.",
    "license": "MIT",
-   "since": "2026-01-23",
-   "found": "2026-12-30"
+   "since": "2026-03-02",
+   "found": "2026-12-31"
   },
   {
-   "repo": "modulestf/modulestf",
+   "repo": "aicodedecode/awesome-muse-skills",
    "section": "general",
-   "about": "Agent skills for Claude Code and Codex that review, change and create reusable Terraform modules by the rules of terraform-aws-modules.",
+   "about": "3,485 agent awesome skills for Muse & other AI agents — 950 originals + 2,535 curated in SKILL.md. Works with Muse, Claude, ChatGPT, Grok, Antigravity. Safety-reviewed & free, by Abhit Tomar · museaicodes.com",
+   "license": "MIT",
+   "since": "2026-09-26",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "VoltAgent/claude-code-skills",
+   "section": "general",
+   "about": "Claude Code skills: a curated collection of 1000+ agent skills from official dev teams and the community, compatible with Claude Code, Codex, Gemini CLI, Cursor, and more.",
+   "license": "MIT",
+   "since": "2025-10-28",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "everyinfra/seo-skills",
+   "section": "general",
+   "about": "Free global SEO/GEO skill for Claude Code, Codex & 10 agent hosts — 18 market portals, 56 stdlib scripts, 672 golden tests, self-update intel loop, monitoring daemon, CI gates. Multilingual GEO, pSEO, CWV, penalty recovery.",
    "license": "Apache-2.0",
-   "since": "2017-11-25",
-   "found": "2026-12-30"
+   "since": "2026-09-28",
+   "found": "2026-12-31"
   },
   {
-   "repo": "gosom/google-maps-scraper",
+   "repo": "jabrena/plinth",
    "section": "general",
-   "about": "Open-source Google Maps scraper for business listings. Export phone numbers, websites, ratings, emails, socials and reviews to CSV or JSONL. Run it locally with the CLI, web UI, or REST API, or connect your AI agent through the built-in MCP",
-   "license": "MIT",
-   "since": "2023-04-22",
-   "found": "2026-12-30"
-  },
-  {
-   "repo": "michael-denyer/pstack-claude",
-   "section": "general",
-   "about": "Antigravity, Claude Code, Codex, Copilot, DeepSeek Harness, Gemini, Grok Build, Kimi Code, MiniMax Code, Muse, OMP, OpenCode, Pi, Prime Agent, etc versions of Poteto's pstack. Rigorous agent workflows with Cursor primitives translated for o",
-   "license": "MIT",
-   "since": "2026-05-26",
-   "found": "2026-12-30"
-  },
-  {
-   "repo": "guilyx/awesome-github-pages-portfolios",
-   "section": "general",
-   "about": "😎 A curated list of awesome github pages porfolio templates 📝",
-   "license": "CC0-1.0",
-   "since": "2020-08-11",
-   "found": "2026-12-30"
-  },
-  {
-   "repo": "LingyiChen-AI/JadeAI",
-   "section": "general",
-   "about": "JadeAI — Free open-source local-first AI Resume Builder & Mock Interviewer (macOS / Windows / Docker). 50+ templates, PDF/image parsing, JD match & ATS scoring, multi-format export, zero paywall.",
+   "about": "Plinth is an AI-native engineering toolkit for modern Java enterprise SDLC, built around reusable Commands, Agents, Skills, and MCP Servers.",
    "license": "Apache-2.0",
-   "since": "2026-02-10",
-   "found": "2026-12-30"
+   "since": "2025-02-08",
+   "found": "2026-12-31"
   },
   {
-   "repo": "mldangelo/personal-site",
+   "repo": "jnMetaCode/ai-shortfilm-prompts",
    "section": "general",
-   "about": "My personal website - built with Next for Static-Export, and GitHub Pages.",
+   "about": "Claude Code Skill that turns any idea into a cinematic, model-ready video prompt — Sora · Kling · Veo · Seedance. 21 genre templates, 5-stage structure, eval-tested. Distilled from the AI short Hollywood director PJ Ace called \"one of the b",
    "license": "MIT",
-   "since": "2014-11-14",
-   "found": "2026-12-30"
+   "since": "2026-05-18",
+   "found": "2026-12-31"
   },
   {
-   "repo": "Gsync/jobsync",
+   "repo": "daymade/claude-code-skills",
    "section": "general",
-   "about": "Job application tracker and AI-powered job search assistant. Helps job seekers manage their search journey with AI resume review, job matching, task logging, and application analytics, all while keeping your data private.",
+   "about": "Professional Claude Code skills marketplace featuring production-ready skills for enhanced development workflows.",
    "license": "MIT",
-   "since": "2024-05-21",
-   "found": "2026-12-30"
+   "since": "2025-10-22",
+   "found": "2026-12-31"
   },
   {
-   "repo": "hua1995116/react-resume-site",
+   "repo": "KalarisLabs/research-agent-skills",
    "section": "general",
-   "about": "木及简历，一款markdown的在线简历工具。 https://www.mujicv.com",
-   "license": "GPL-3.0",
-   "since": "2021-02-19",
-   "found": "2026-12-30"
+   "about": "Turn your AI agents into academic researchers and co-scientists with 250 skills solving the biggest problems in agent assisted research",
+   "license": "MIT",
+   "since": "2026-07-07",
+   "found": "2026-12-31"
   },
   {
-   "repo": "yunanwg/brilliant-CV",
+   "repo": "Aperivue/medsci-skills",
    "section": "general",
-   "about": "💼 another CV template for your job application, yet powered by Typst and more",
+   "about": "Agent Skills for medical research: look references up in PubMed, CrossRef and OpenAlex, audit a manuscript against any of 49 reporting guidelines and risk-of-bias tools, plus statistics, figures and submission. For Claude Code, Codex, Curso",
+   "license": "MIT",
+   "since": "2026-04-06",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "zenstory-ai/oh-story",
+   "section": "general",
+   "about": "网文写作 Agent 技能包：扫榜、拆文、大纲细纲、长短篇连载、伏笔追踪、去AI味与封面生成，适配 Claude Code / Codex 等 ｜ Agent skills for writing web novels",
+   "license": "MIT",
+   "since": "2026-04-22",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "nanocoai/nanoclaw",
+   "section": "general",
+   "about": "Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Disco",
+   "license": "MIT",
+   "since": "2026-01-31",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "oaustegard/claude-skills",
+   "section": "general",
+   "about": "My collection of Claude skills",
+   "license": "MIT",
+   "since": "2025-10-17",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "nexscope-ai/eCommerce-Skills",
+   "section": "general",
+   "about": "E-commerce skills for AI agents — product research, marketing automation, supply chain optimization, and business analytics for online sellers across Amazon, Shopify, Etsy, TikTok Shop, and all platforms.",
+   "license": "MIT",
+   "since": "2026-03-18",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "majiayu000/spellbook",
+   "section": "general",
+   "about": "Cross-runtime skills for Claude Code, Codex, and multi-agent workflows.",
+   "license": "MIT",
+   "since": "2025-12-09",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "huytieu/COG-second-brain",
+   "section": "general",
+   "about": "Self-evolving second brain with 49 AI skills, 10 agents, and people CRM. Closed-loop harness: a V-model verification lifecycle where the worker never grades its own homework. Plus paired anti-slop design skills for marketing and product UI.",
+   "license": "MIT",
+   "since": "2025-10-15",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "heilcheng/awesome-agent-skills",
+   "section": "general",
+   "about": "Tutorials, Guides and Agent Skills Directories",
+   "license": "MIT",
+   "since": "2025-12-29",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "coco-research/coco",
+   "section": "general",
+   "about": "Summon an advisory board of expert personas, plus agent skills and slash commands, for Claude Code, Cursor, Codex and other AI coding tools.",
    "license": "Apache-2.0",
-   "since": "2023-04-28",
-   "found": "2026-12-30"
+   "since": "2026-04-25",
+   "found": "2026-12-31"
   },
   {
-   "repo": "mitchelloharawild/vitae",
+   "repo": "bam-bam-2/solo-skills",
    "section": "general",
-   "about": "R Markdown Résumés and CVs",
-   "license": "GPL-3.0",
-   "since": "2018-11-21",
-   "found": "2026-12-30"
-  },
-  {
-   "repo": "visiky/resume",
-   "section": "general",
-   "about": "🚀 在线简历生成器",
+   "about": "혼자 일하는 사람이 AI 에이전트에게 맡길 수 있는 일 32가지",
    "license": "MIT",
-   "since": "2017-03-19",
-   "found": "2026-12-30"
+   "since": "2026-08-22",
+   "found": "2026-12-31"
   },
   {
-   "repo": "guilhermeborgesbastos/live-resume",
+   "repo": "kevinluosl/deepbot",
    "section": "general",
-   "about": "简历模版 Create a professional website & resume that highlights your skills and experience, with a built-in AI assistant that lets visitors ask questions about your background, certifications, and articles.",
+   "about": "DeepBot is a system-level AI assistant built for both personal productivity and enterprise workflows — one-click setup, seamless experience, and native Feishu integration.",
    "license": "MIT",
-   "since": "2020-03-29",
-   "found": "2026-12-30"
+   "since": "2026-01-30",
+   "found": "2026-12-31"
   },
   {
-   "repo": "Robinson-AI-Lab/FridayOS1.0",
+   "repo": "karanb192/awesome-claude-skills",
    "section": "general",
-   "about": "Local-first AI second brain & personal knowledge management: Six-Brain Markdown blueprint, Obsidian example vault, offline deployment and bilingual guides. 六脑方法 · 本地知识管理",
+   "about": "🎯 The definitive collection of 50+ verified Awesome Claude Skills for Claude Code, Claude.ai, and API. Boost productivity with TDD, debugging, git workflows, document processing, and more. Community-driven, actively maintained.",
    "license": "MIT",
-   "since": "2026-06-09",
-   "found": "2026-12-30"
+   "since": "2025-10-21",
+   "found": "2026-12-31"
   },
   {
-   "repo": "rahilp/second-brain-cloudflare",
+   "repo": "OpenSenseNova/SenseNova-Skills",
    "section": "general",
-   "about": "One memory layer, every AI tool. Store anything once — recall it in Claude, ChatGPT, Cursor, or any MCP client. Self-hosted on Cloudflare's free tier.",
+   "about": "Modular SenseNova skills for building AI-powered office assistants and productivity workflows",
    "license": "MIT",
-   "since": "2026-05-09",
-   "found": "2026-12-30"
+   "since": "2026-04-14",
+   "found": "2026-12-31"
   },
   {
-   "repo": "cropflre/nowen-note",
+   "repo": "ai-job-search-dev/ai-job-search",
    "section": "general",
-   "about": "Self-hosted, offline-first workspace: Rich Text & Markdown, native Office (Word/Excel/PPT), finance & asset tracking, mind maps, tasks, journals, AI Copilot, RAG & MCP on Docker/NAS. | 开源自托管全能工作台：富文本/Markdown、原生 Office、记账与物品资产、脑图/任务/日记、AI 副",
-   "license": "GPL-3.0",
+   "about": "The job search that runs on your machine. AI job application framework built on Claude Code: evaluate postings, tailor CVs, write cover letters, prep interviews. Fork it and own it.",
+   "license": "MIT",
+   "since": "2026-03-18",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "pqthangv/AutoInternshipClaude",
+   "section": "general",
+   "about": "Claude and ChatGPT skills that find internships, tailor your resume, fill applications and track them. 400 applications in 4 days.",
+   "license": "MIT",
+   "since": "2026-10-30",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "qbeka/jev-job-search",
+   "section": "general",
+   "about": "Find software internships and new-grad jobs, fill the application forms, check every answer on the page, and send the ones you approve. JEV decides, code acts, Claude writes. Runs on your machine with Claude Code.",
+   "license": "MIT",
+   "since": "2026-10-02",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "AienTech/dossier",
+   "section": "general",
+   "about": "A self-hosted job search and resume builder app that writes tailored resumes and cover letters from your profile.",
+   "license": "AGPL-3.0",
+   "since": "2026-10-03",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "Fergana-Labs/stash",
+   "section": "general",
+   "about": "Open-source infrastructure for agents that learn from experience. Capture production traces and turn lessons into reusable knowledge and skills.",
+   "license": "MIT",
    "since": "2026-02-12",
-   "found": "2026-12-30"
+   "found": "2026-12-31"
   },
   {
-   "repo": "axoviq-ai/synthadoc",
+   "repo": "silverbulletmd/silverbullet",
    "section": "general",
-   "about": "Synthadoc: an open-source, self-hosted, self-improving LLM wiki and knowledge compiler. Turns PDFs, Office files, web pages and video into a Markdown wiki that cites exact source lines, flags and fixes contradictions. A RAG alternative with",
-   "license": "AGPL-3.0",
-   "since": "2026-04-11",
-   "found": "2026-12-30"
-  },
-  {
-   "repo": "memex-lab/memex",
-   "section": "general",
-   "about": "Open-source, local-first AI journal app for iOS and Android. Capture text, photos, and voice — AI agents organize them into timeline cards and insights. Your data stays on your device. Bring your own LLM (OpenAI, Claude, Gemini, Ollama, and",
-   "license": "GPL-3.0",
-   "since": "2026-03-11",
-   "found": "2026-12-30"
-  },
-  {
-   "repo": "crow-hq/llm-wiki-v2",
-   "section": "general",
-   "about": "An LLM wiki for your documents and your agents' memory, as linked Markdown notes you can open and edit. A small classifier decides where each thing is filed and what it merges into; the LLM only writes. Filing takes 63% fewer LLM tokens tha",
-   "license": "AGPL-3.0",
-   "since": "2026-09-24",
-   "found": "2026-12-30"
-  },
-  {
-   "repo": "hhyqhh/inno-agent",
-   "section": "general",
-   "about": "An open-source personal learning agent with three-layer memory (learner profile / wiki knowledge base / cross-conversation recall), a proactive scheduler, personal IM channels, and a workspace-scoped Practice Lab — built on the Pi SDK.",
+   "about": "The malleable knowledge base for you and your team. Powered by Markdown and Lua.",
    "license": "MIT",
-   "since": "2026-05-28",
-   "found": "2026-12-30"
+   "since": "2022-02-16",
+   "found": "2026-12-31"
   },
   {
-   "repo": "eugeniughelbur/obsidian-second-brain",
+   "repo": "mohamed-chs/convoviz",
    "section": "general",
-   "about": "Persistent memory for Claude Code, Codex and 6 other AI agents, stored as plain markdown in your Obsidian vault. New: Crew, one shared logbook so Claude Code, Codex, Cursor and Grok Bot know what each other did. 53 commands: semantic search",
+   "about": "Export your ChatGPT history to Markdown: readable notes for Obsidian, plus private charts and word clouds of how you use ChatGPT. Runs locally.",
    "license": "MIT",
-   "since": "2026-03-24",
-   "found": "2026-12-30"
+   "since": "2023-09-16",
+   "found": "2026-12-31"
   },
   {
-   "repo": "davekilleen/Dex",
+   "repo": "AgriciDaniel/claude-obsidian",
    "section": "general",
-   "about": "Your AI Chief of Staff — a personal operating system starter kit that adapts to your role. No coding required.",
+   "about": "Self-organizing AI second brain for Obsidian + Claude Code. Drop any source and Claude reads, links, and files it into one connected knowledge graph of plain Markdown you own. AI note-taking, personal knowledge management (PKM), and an open",
    "license": "MIT",
-   "since": "2026-01-26",
-   "found": "2026-12-30"
+   "since": "2026-04-07",
+   "found": "2026-12-31"
   },
   {
-   "repo": "goniszewski/grimoire",
+   "repo": "EXXETA/exxperts",
    "section": "general",
-   "about": "Bookmark manager for the wizards 🧙",
+   "about": "A free, open-source AI workspace for your desktop. Each project gets its own room that learns as you chat. Bring your files, connect your tools, automate tasks and switch AI models without starting over.",
+   "license": "Apache-2.0",
+   "since": "2026-07-07",
+   "found": "2026-12-31"
+  },
+  {
+   "repo": "helloianneo/obsidian-ai-second-brain",
+   "section": "general",
+   "about": "Obsidian + Claude AI 个人知识库完整搭建指南 | 基于 Karpathy LLM Wiki 方法论 | 4 阶段 12 步 | 不用写代码",
    "license": "MIT",
-   "since": "2023-06-22",
-   "found": "2026-12-30"
-  },
-  {
-   "repo": "SamurAIGPT/llm-wiki-agent",
-   "section": "general",
-   "about": "A personal knowledge base that builds and maintains itself. Drop in sources — Claude (or Codex/Gemini) reads them, extracts knowledge, and maintains a persistent interlinked wiki. Works with Claude Code, Codex, OpenCode, Gemini CLI. No API ",
-   "license": "MIT",
-   "since": "2023-04-21",
-   "found": "2026-12-30"
-  },
-  {
-   "repo": "codexu/note-gen",
-   "section": "general",
-   "about": "Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI.",
-   "license": "GPL-3.0",
-   "since": "2024-08-06",
-   "found": "2026-12-30"
+   "since": "2026-04-13",
+   "found": "2026-12-31"
   }
  ]
 }
