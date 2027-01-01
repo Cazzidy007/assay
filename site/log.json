@@ -1,5 +1,14 @@
 [
  {
+  "date": "2027-01-01",
+  "note": "Looked at MedSci Skills and Torsten for pharma and AudioSmith for voice. All three are on watch.",
+  "ids": [
+   "medsci-skills",
+   "torsten",
+   "audiosmith"
+  ]
+ },
+ {
   "date": "2026-12-31",
   "note": "Looked at PKNCA for pharma, MLX-Audio for voice and diff-diff for marketing. All three are on watch.",
   "ids": [

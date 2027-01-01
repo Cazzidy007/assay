@@ -1444,5 +1444,53 @@
   "updated": "2026-12-30",
   "people": 45,
   "added": "2026-12-31"
+ },
+ {
+  "id": "medsci-skills",
+  "name": "MedSci Skills",
+  "section": "business",
+  "shelf": "Pharma",
+  "verdict": "watch",
+  "what": "Skills for medical research papers: checks that every reference exists, audits against CONSORT and other reporting rules, and rechecks the arithmetic.",
+  "proof": "read",
+  "why": "Read, not run: the guide, several skills and where its scripts connect. Made by a physician with a preprint and 15 helpers. Strong, but 51 skills is a lot to vouch for.",
+  "repo": "Aperivue/medsci-skills",
+  "url": "https://github.com/Aperivue/medsci-skills",
+  "since": "2026",
+  "updated": "2026-12-31",
+  "people": 16,
+  "added": "2027-01-01"
+ },
+ {
+  "id": "torsten",
+  "name": "Torsten",
+  "section": "business",
+  "shelf": "Pharma",
+  "verdict": "watch",
+  "what": "Adds standard drug dosing and exposure models to Stan, a statistics language, for Bayesian pharmacology work.",
+  "proof": "read",
+  "why": "Read, not run: the guide, change notes and recent history. Made by Metrum Research Group since 2018, with published work. For model coders. nlmixr2 and PK-Sim come first.",
+  "repo": "metrumresearchgroup/Torsten",
+  "url": "https://github.com/metrumresearchgroup/Torsten",
+  "since": "2018",
+  "updated": "2026-11-29",
+  "people": 3,
+  "added": "2027-01-01"
+ },
+ {
+  "id": "audiosmith",
+  "name": "AudioSmith",
+  "section": "content",
+  "shelf": "Voice",
+  "verdict": "watch",
+  "what": "A Mac app for voice work: text to speech, audiobooks, dubbing and transcripts, all on your own machine.",
+  "proof": "read",
+  "why": "Read, not run: the guide, privacy notes and how cloning is guarded. No tracking, and it watermarks what it makes. But one person's work, under three months old.",
+  "repo": "hehehai/AudioSmith",
+  "url": "https://github.com/hehehai/AudioSmith",
+  "since": "2026",
+  "updated": "2026-12-31",
+  "people": 2,
+  "added": "2027-01-01"
  }
 ]
