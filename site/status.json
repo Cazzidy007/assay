@@ -1,20 +1,23 @@
 {
- "checked": "2026-12-31",
+ "checked": "2027-01-01",
  "repos": {
-  "ArcReel/ArcReel": {
+  "Aperivue/medsci-skills": {
    "updated": "2026-12-31"
+  },
+  "ArcReel/ArcReel": {
+   "updated": "2027-01-01"
   },
   "CiwPython/Ciw": {
    "updated": "2025-12-05"
   },
   "Comfy-Org/ComfyUI": {
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   "DogInfantry/claude-skill-management-consultant-B1": {
    "updated": "2026-12-28"
   },
   "FinancePy-Org/FinancePy": {
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   "JerBouma/FinanceToolkit": {
    "updated": "2026-12-28"
@@ -62,7 +65,7 @@
    "updated": "2026-12-29"
   },
   "WyattBlue/auto-editor": {
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   "aapersh/strategy-skills-for-claude": {
    "updated": "2026-09-08"
@@ -71,7 +74,7 @@
    "updated": "2026-02-28"
   },
   "actualbudget/actual": {
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   "anthropics/financial-services": {
    "updated": "2026-11-30"
@@ -92,7 +95,7 @@
    "updated": "2026-12-30"
   },
   "career-ops-hq/career-ops": {
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   "cjpais/Handy": {
    "updated": "2026-12-22"
@@ -116,7 +119,7 @@
    "updated": "2026-12-11"
   },
   "dgunning/edgartools": {
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   "excalidraw/excalidraw": {
    "updated": "2026-12-27"
@@ -140,40 +143,43 @@
    "updated": "2026-12-30"
   },
   "google/or-tools": {
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   "hardikpandya/stop-slop": {
    "updated": "2026-03-17"
   },
   "haris-musa/excel-mcp-server": {
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   "harry0703/MoneyPrinterTurbo": {
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
+  },
+  "hehehai/AudioSmith": {
+   "updated": "2026-12-31"
   },
   "hesim-dev/hesim": {
-   "updated": "2026-01-16"
+   "updated": "2026-12-31"
   },
   "hexgrad/kokoro": {
    "updated": "2025-08-06"
   },
   "heygen-com/hyperframes": {
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   "humanpred/pknca": {
    "updated": "2026-12-30"
   },
   "igerber/diff-diff": {
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   "k2-fsa/sherpa-onnx": {
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   "karakeep-app/karakeep": {
    "updated": "2026-12-30"
   },
   "lawvable/agent-skills": {
-   "updated": "2026-12-28"
+   "updated": "2026-12-31"
   },
   "lfnovo/open-notebook": {
    "updated": "2026-12-29"
@@ -184,11 +190,14 @@
   "mattpocock/skills": {
    "updated": "2026-12-28"
   },
+  "metrumresearchgroup/Torsten": {
+   "updated": "2026-11-29"
+  },
   "microsoft/markitdown": {
    "updated": "2026-12-14"
   },
   "mkiol/dsnote": {
-   "updated": "2026-12-29"
+   "updated": "2026-12-31"
   },
   "mohitagw15856/pm-claude-skills": {
    "updated": "2026-12-29"
@@ -212,7 +221,7 @@
    "updated": "2026-11-08"
   },
   "pymc-labs/pymc-marketing": {
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   },
   "remotion-dev/skills": {
    "updated": "2026-12-30"
@@ -221,7 +230,7 @@
    "updated": "2026-12-14"
   },
   "richardr1126/openreader": {
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   "scenario-labs/skills": {
    "updated": "2026-12-30"
@@ -239,7 +248,7 @@
    "updated": "2026-03-27"
   },
   "wondelai/skills": {
-   "updated": "2026-12-30"
+   "updated": "2026-12-31"
   }
  }
 }
