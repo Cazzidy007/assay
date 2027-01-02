@@ -1492,5 +1492,53 @@
   "updated": "2026-12-31",
   "people": 2,
   "added": "2027-01-01"
+ },
+ {
+  "id": "ghostfolio",
+  "name": "Ghostfolio",
+  "section": "general",
+  "shelf": "Money",
+  "verdict": "watch",
+  "what": "A free app that tracks your stocks and funds across brokers in one place, with returns, dividends and a breakdown of what you own.",
+  "proof": "read",
+  "why": "Read, not run: the guide, settings and where it sends data. Well run since 2021. But hosting it yourself needs Docker and a database, and the easy route is paid.",
+  "repo": "ghostfolio/ghostfolio",
+  "url": "https://github.com/ghostfolio/ghostfolio",
+  "since": "2021",
+  "updated": "2027-01-02",
+  "people": 348,
+  "added": "2027-01-02"
+ },
+ {
+  "id": "invokeai",
+  "name": "Invoke",
+  "section": "content",
+  "shelf": "Images",
+  "verdict": "watch",
+  "what": "A free desktop workbench for making and editing AI images on your own computer. Paint over one area and describe what should go there.",
+  "proof": "read",
+  "why": "Read, not run: the guide and code, with no tracking found. Friendlier than ComfyUI, but it needs a strong graphics card, and its company team left for Adobe.",
+  "repo": "invoke-ai/InvokeAI",
+  "url": "https://github.com/invoke-ai/InvokeAI",
+  "since": "2021",
+  "updated": "2027-01-02",
+  "people": 478,
+  "added": "2027-01-02"
+ },
+ {
+  "id": "vocello",
+  "name": "Vocello",
+  "section": "content",
+  "shelf": "Voice",
+  "verdict": "watch",
+  "what": "A Mac and iPhone app that reads your script aloud in a natural voice, or in one you describe, all on your own device.",
+  "proof": "read",
+  "why": "Read, not run: the guide, security notes and every web address in its code. Only model downloads go online. But it is one person's work and needs the newest macOS.",
+  "repo": "PowerBeef/Vocello",
+  "url": "https://github.com/PowerBeef/Vocello",
+  "since": "2026",
+  "updated": "2027-01-02",
+  "people": 2,
+  "added": "2027-01-02"
  }
 ]
