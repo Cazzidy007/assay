@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01",
+ "checked": "2027-01-02",
  "repos": {
   "Aperivue/medsci-skills": {
    "updated": "2026-12-31"
@@ -29,7 +29,7 @@
    "updated": "2026-06-10"
   },
   "Neywa-Labs/mlx-audio": {
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   "Nixtla/statsforecast": {
    "updated": "2026-12-28"
@@ -59,7 +59,7 @@
    "updated": "2026-12-21"
   },
   "Stirling-Tools/Stirling-PDF": {
-   "updated": "2026-12-28"
+   "updated": "2027-01-01"
   },
   "Vincentwei1021/video-shotcraft": {
    "updated": "2026-12-29"
@@ -74,7 +74,7 @@
    "updated": "2026-02-28"
   },
   "actualbudget/actual": {
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   "anthropics/financial-services": {
    "updated": "2026-11-30"
@@ -119,7 +119,7 @@
    "updated": "2026-12-11"
   },
   "dgunning/edgartools": {
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   "excalidraw/excalidraw": {
    "updated": "2026-12-27"
@@ -167,7 +167,7 @@
    "updated": "2027-01-01"
   },
   "humanpred/pknca": {
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   "igerber/diff-diff": {
    "updated": "2027-01-01"
@@ -176,7 +176,7 @@
    "updated": "2027-01-01"
   },
   "karakeep-app/karakeep": {
-   "updated": "2026-12-30"
+   "updated": "2027-01-02"
   },
   "lawvable/agent-skills": {
    "updated": "2026-12-31"
@@ -197,10 +197,10 @@
    "updated": "2026-12-14"
   },
   "mkiol/dsnote": {
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   "mohitagw15856/pm-claude-skills": {
-   "updated": "2026-12-29"
+   "updated": "2027-01-01"
   },
   "mvanhorn/last30days-skill": {
    "updated": "2026-12-30"
@@ -233,7 +233,7 @@
    "updated": "2027-01-01"
   },
   "scenario-labs/skills": {
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   "schelskedevco/ignidash": {
    "updated": "2026-12-02"
@@ -248,7 +248,7 @@
    "updated": "2026-03-27"
   },
   "wondelai/skills": {
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   }
  }
 }
